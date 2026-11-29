@@ -101,6 +101,15 @@
       "pid": 1817114,
       "ch": "pgl",
       "done": true
+    },
+    {
+      "key": "2026-11-30",
+      "start": "2026-11-30T11:00:00Z",
+      "event": "PGL Major Singapore 2026",
+      "pid": 1817126,
+      "ch": "pgl",
+      "prevPid": 1817125,
+      "prevUntil": "2026-11-30T13:30:00.000Z"
     }
   ],
   "links": [
