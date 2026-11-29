@@ -69,7 +69,8 @@
       "pid": 1817114,
       "ch": "pgl",
       "decoy": true,
-      "after": "2026-11-28"
+      "after": "2026-11-28",
+      "done": true
     }
   ],
   "links": [
@@ -243,7 +244,8 @@
       "match": "2026-11-29",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2944040310?t=0h44m35s",
-      "createdAt": "2026-11-29T06:04:44.378Z"
+      "createdAt": "2026-11-29T06:04:44.378Z",
+      "end": "1h39m45s"
     },
     {
       "id": "2026-11-29-map1",
