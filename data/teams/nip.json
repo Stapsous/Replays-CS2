@@ -309,6 +309,21 @@
       "kind": "prevu",
       "url": "https://www.twitch.tv/videos/2944040310?t=0h41m29s",
       "createdAt": "2026-11-29T06:04:44.378Z"
+    },
+    {
+      "id": "2026-11-29-definitif",
+      "match": "2026-11-29",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2944040310?t=0h48m37s",
+      "createdAt": "2026-11-29T06:09:54.756Z"
+    },
+    {
+      "id": "2026-11-29-map1",
+      "match": "2026-11-29",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2944040310?t=0h49m07s",
+      "createdAt": "2026-11-29T06:09:54.756Z"
     }
   ],
   "team": {
