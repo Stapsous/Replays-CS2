@@ -284,6 +284,15 @@
       "event": "Exort Fiesta Season 4 2026",
       "pid": 1819328,
       "ch": ""
+    },
+    {
+      "key": "2026-11-29",
+      "start": "2026-11-29T16:00:00Z",
+      "event": "Exort Fiesta Season 4 2026",
+      "pid": 1819333,
+      "ch": "",
+      "decoy": true,
+      "after": "2026-11-28"
     }
   ],
   "links": [
