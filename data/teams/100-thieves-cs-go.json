@@ -109,7 +109,8 @@
       "pid": 1817126,
       "ch": "pgl",
       "prevPid": 1817124,
-      "prevUntil": "2026-11-30T14:16:41.000Z"
+      "prevUntil": "2026-11-30T14:16:41.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -416,7 +417,8 @@
       "match": "2026-11-30",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2945038398?t=6h33m14s",
-      "createdAt": "2026-11-30T11:57:14.388Z"
+      "createdAt": "2026-11-30T11:57:14.388Z",
+      "end": "9h06m12s"
     },
     {
       "id": "2026-11-30-map1",
@@ -439,8 +441,9 @@
       "match": "2026-11-30",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2945038398?t=6h33m14s",
-      "createdAt": "2026-11-30T11:57:14.388Z"
+      "url": "https://www.twitch.tv/videos/2945038398?t=9h06m42s",
+      "createdAt": "2026-11-30T11:57:14.388Z",
+      "unplayed": true
     }
   ],
   "team": {
