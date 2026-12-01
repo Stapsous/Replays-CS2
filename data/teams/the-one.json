@@ -45,7 +45,8 @@
       "pid": 1817128,
       "ch": "pgl",
       "decoy": true,
-      "after": "2026-11-30"
+      "after": "2026-11-30",
+      "done": true
     }
   ],
   "links": [
@@ -158,7 +159,8 @@
       "match": "2026-12-01",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2945937873?t=0h49m00s",
-      "createdAt": "2026-12-01T06:04:29.077Z"
+      "createdAt": "2026-12-01T06:04:29.077Z",
+      "end": "2h47m46s"
     },
     {
       "id": "2026-12-01-map1",
@@ -181,8 +183,9 @@
       "match": "2026-12-01",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2945937873?t=0h49m00s",
-      "createdAt": "2026-12-01T06:04:29.077Z"
+      "url": "https://www.twitch.tv/videos/2945937873?t=2h48m16s",
+      "createdAt": "2026-12-01T06:04:29.077Z",
+      "unplayed": true
     }
   ],
   "team": {
