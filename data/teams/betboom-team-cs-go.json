@@ -99,6 +99,15 @@
       "pid": 1781487,
       "ch": "eslcs",
       "done": true
+    },
+    {
+      "key": "2026-12-02",
+      "start": "2026-12-02T09:00:00Z",
+      "event": "PGL Major Singapore 2026",
+      "pid": 1817140,
+      "ch": "pgl",
+      "prevPid": 1817139,
+      "prevUntil": "2026-12-02T11:30:00.000Z"
     }
   ],
   "links": [
