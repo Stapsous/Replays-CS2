@@ -89,7 +89,15 @@
       "start": "2026-12-01T11:00:00Z",
       "event": "ROG Journey Winter 2026",
       "pid": 1818673,
-      "ch": "streamcast_cs"
+      "ch": "streamcast_cs",
+      "done": true
+    },
+    {
+      "key": "2026-12-01-2",
+      "start": "2026-12-01T14:00:00Z",
+      "event": "ROG Journey Winter 2026",
+      "pid": 1818675,
+      "ch": ""
     }
   ],
   "links": [
@@ -346,7 +354,8 @@
       "match": "2026-12-01",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2946057539?t=0h21m21s",
-      "createdAt": "2026-12-01T11:03:52.643Z"
+      "createdAt": "2026-12-01T11:03:52.643Z",
+      "end": "3h05m11s"
     },
     {
       "id": "2026-12-01-map1",
@@ -369,7 +378,7 @@
       "match": "2026-12-01",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2946057539?t=0h21m21s",
+      "url": "https://www.twitch.tv/videos/2946057539?t=2h32m38s",
       "createdAt": "2026-12-01T11:03:52.643Z"
     }
   ],
