@@ -108,6 +108,13 @@
       "prevPid": 1781487,
       "prevUntil": "2026-11-08T09:06:00.000Z",
       "done": true
+    },
+    {
+      "key": "2026-12-04",
+      "start": "2026-12-04T14:00:00Z",
+      "event": "ESL Challenger League Asia Cup #4 season 52 2026",
+      "pid": 1848623,
+      "ch": ""
     }
   ],
   "links": [
