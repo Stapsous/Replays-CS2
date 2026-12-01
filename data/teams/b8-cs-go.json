@@ -99,7 +99,8 @@
       "pid": 1818675,
       "ch": "streamcast_cs",
       "prevPid": 1818673,
-      "prevUntil": "2026-12-01T16:00:35.000Z"
+      "prevUntil": "2026-12-01T16:00:35.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -388,7 +389,8 @@
       "match": "2026-12-01-2",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2946057539?t=3h40m08s",
-      "createdAt": "2026-12-01T14:19:33.267Z"
+      "createdAt": "2026-12-01T14:19:33.267Z",
+      "end": "6h18m46s"
     },
     {
       "id": "2026-12-01-2-map1",
@@ -411,7 +413,7 @@
       "match": "2026-12-01-2",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2946057539?t=3h40m08s",
+      "url": "https://www.twitch.tv/videos/2946057539?t=5h34m50s",
       "createdAt": "2026-12-01T14:19:33.267Z"
     }
   ],
