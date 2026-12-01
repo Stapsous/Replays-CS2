@@ -599,6 +599,37 @@
       "map": 3,
       "url": "https://www.twitch.tv/videos/2945038398?t=6h06m38s",
       "createdAt": "2026-11-30T09:21:47.195Z"
+    },
+    {
+      "id": "2026-12-01-definitif",
+      "match": "2026-12-01",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2945937873?t=6h12m35s",
+      "createdAt": "2026-12-01T11:29:34.596Z"
+    },
+    {
+      "id": "2026-12-01-map1",
+      "match": "2026-12-01",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2945937873?t=6h13m05s",
+      "createdAt": "2026-12-01T11:29:34.596Z"
+    },
+    {
+      "id": "2026-12-01-map2",
+      "match": "2026-12-01",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2945937873?t=6h12m35s",
+      "createdAt": "2026-12-01T11:29:34.596Z"
+    },
+    {
+      "id": "2026-12-01-map3",
+      "match": "2026-12-01",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2945937873?t=6h12m35s",
+      "createdAt": "2026-12-01T11:29:34.596Z"
     }
   ],
   "team": {
