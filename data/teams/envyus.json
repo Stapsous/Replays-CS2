@@ -85,7 +85,8 @@
       "pid": 1818680,
       "ch": "croissantstrike",
       "prevPid": 1818679,
-      "prevUntil": "2026-12-02T16:00:55.000Z"
+      "prevUntil": "2026-12-02T16:00:55.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -315,7 +316,8 @@
       "match": "2026-12-02-2",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2946983127?t=3h43m04s",
-      "createdAt": "2026-12-02T14:30:04.538Z"
+      "createdAt": "2026-12-02T14:30:04.538Z",
+      "end": "7h27m17s"
     },
     {
       "id": "2026-12-02-2-map1",
@@ -338,7 +340,7 @@
       "match": "2026-12-02-2",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2946983127?t=3h43m04s",
+      "url": "https://www.twitch.tv/videos/2946983127?t=6h08m46s",
       "createdAt": "2026-12-02T14:30:04.538Z"
     }
   ],

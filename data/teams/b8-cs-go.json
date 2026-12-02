@@ -101,6 +101,15 @@
       "prevPid": 1818673,
       "prevUntil": "2026-12-01T16:00:35.000Z",
       "done": true
+    },
+    {
+      "key": "2026-12-02",
+      "start": "2026-12-02T18:15:00Z",
+      "event": "ROG Journey Winter 2026",
+      "pid": 1818682,
+      "ch": "esportstudion",
+      "decoy": true,
+      "after": "2026-12-01-2"
     }
   ],
   "links": [
