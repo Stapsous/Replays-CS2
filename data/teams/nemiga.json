@@ -85,7 +85,8 @@
       "pid": 1817140,
       "ch": "pgl",
       "prevPid": 1817139,
-      "prevUntil": "2026-12-02T11:30:00.000Z"
+      "prevUntil": "2026-12-02T11:30:00.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -382,7 +383,8 @@
       "match": "2026-12-02",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2946789467?t=0h48m14s",
-      "createdAt": "2026-12-02T04:07:33.163Z"
+      "createdAt": "2026-12-02T04:07:33.163Z",
+      "end": "3h41m52s"
     },
     {
       "id": "2026-12-02-map1",
@@ -405,7 +407,7 @@
       "match": "2026-12-02",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2946789467?t=0h48m14s",
+      "url": "https://www.twitch.tv/videos/2946789467?t=2h58m03s",
       "createdAt": "2026-12-02T04:07:33.163Z"
     }
   ],
