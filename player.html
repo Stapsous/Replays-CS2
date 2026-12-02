@@ -84,6 +84,14 @@
   .cover[hidden] { display: none; }
   .cover-play { width: 84px; height: 84px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; }
   .cover-play svg { width: 40px; height: 40px; margin-left: 4px; }
+  /* Téléphone : le faux bouton est posé à l'endroit exact du « Commencer à regarder » de Twitch (avertissement
+     « contenu destiné à certains publics »), mesuré sur un téléphone : 198 px sous le centre du lecteur Twitch.
+     Sans avertissement, un appui n'importe où dans le lecteur lance la vidéo. */
+  .cover.aim .cover-play { position: absolute; left: 50%; top: var(--aim-y, 50%); transform: translate(-50%, -50%); width: min(240px, 70%); height: 40px; border-radius: 20px; gap: 8px; font-size: 16px; font-weight: 700; }
+  .cover.aim .cover-play svg { width: 20px; height: 20px; margin-left: 0; }
+  .cover.aim .cover-cd { position: absolute; left: 0; right: 0; top: calc(var(--aim-y, 50%) + 34px); }
+  .cover-txt { display: none; }
+  .cover.aim .cover-txt { display: inline; }
   button.main[hidden] { display: none; }
   /* Avant le premier lancement, ces commandes ne marchent pas (Twitch exige un appui dans la vidéo) : masquées */
   .stage.not-started ~ .bar .seek, .stage.not-started ~ .bar #b-restart, .stage.not-started ~ .bar .clock { display: none; }
@@ -134,11 +142,11 @@
 <script src="https://player.twitch.tv/js/embed/v1.js"></script>
 </head>
 <body>
-<p class="start-hint" id="start-hint" hidden>Touche la vidéo pour lancer, puis « Start Watching » si Twitch l'affiche.</p>
+<p class="start-hint" id="start-hint" hidden>Touche « Regarder » pour lancer.</p>
 <div class="stage not-started" id="stage" hidden>
   <div id="player"></div>
   <div class="shield" id="shield"></div>
-  <div class="cover" id="cover"><span class="cover-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg></span><span class="cover-cd" id="cover-cd"></span><button class="cover-now" id="cover-now" type="button">Afficher l'aperçu</button></div>
+  <div class="cover" id="cover"><span class="cover-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg><span class="cover-txt">Regarder</span></span><span class="cover-cd" id="cover-cd"></span><button class="cover-now" id="cover-now" type="button">Afficher l'aperçu</button></div>
   <div class="flash" id="flash"></div>
   <div class="stats" id="stats" hidden></div>
   <div class="gate" id="gate"></div>
@@ -312,6 +320,16 @@
     }, 1000);
   }
   document.getElementById("cover-now").addEventListener("click", uncover);
+  function aim() {
+    if (cover.hidden || !TOUCH()) { cover.classList.remove("aim"); return; }
+    var f = document.querySelector("#player iframe"); if (!f) return;
+    var fr = f.getBoundingClientRect(), sr = stage.getBoundingClientRect();
+    var y = fr.top + fr.height / 2 + 198 - sr.top;
+    if (y + 24 > sr.height) y = sr.height - 24;
+    cover.style.setProperty("--aim-y", Math.round(y) + "px");
+    cover.classList.add("aim");
+  }
+  aim(); var aimTimer = setInterval(function () { if (cover.hidden) clearInterval(aimTimer); else aim(); }, 300);
   function sync() {
     var p = paused();
     stage.classList.toggle("is-paused", p);
