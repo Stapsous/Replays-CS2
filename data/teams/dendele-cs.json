@@ -110,6 +110,17 @@
       "event": "ESL Challenger League South America Cup #4 season 52 2026",
       "pid": 1848578,
       "ch": ""
+    },
+    {
+      "key": "2026-12-03-2",
+      "start": "2026-12-03T09:00:00Z",
+      "event": "PGL Major Singapore 2026",
+      "pid": 1817154,
+      "ch": "pgl",
+      "decoy": true,
+      "after": "2026-12-02",
+      "prevPid": 1817147,
+      "prevUntil": "2026-12-03T11:30:00.000Z"
     }
   ],
   "links": [
