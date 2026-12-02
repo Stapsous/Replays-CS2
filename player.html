@@ -87,7 +87,9 @@
   /* Téléphone : le faux bouton est posé à l'endroit exact du « Commencer à regarder » de Twitch (avertissement
      « contenu destiné à certains publics »), mesuré sur un téléphone : 198 px sous le centre du lecteur Twitch.
      Sans avertissement, un appui n'importe où dans le lecteur lance la vidéo. */
-  .cover.aim .cover-play { position: absolute; left: 50%; top: var(--aim-y, 50%); transform: translate(-50%, -50%); width: min(240px, 70%); height: 40px; border-radius: 20px; gap: 8px; font-size: 16px; font-weight: 700; }
+  .cover.aim .cover-play { position: absolute; left: var(--aim-x, 50%); top: var(--aim-y, 50%); transform: translate(-50%, -50%); width: min(240px, 70%); height: 40px; border-radius: 20px; gap: 8px; font-size: 16px; font-weight: 700; }
+  /* Lecteur large (PC) : Twitch met l'image à gauche et le texte à droite, bouton aligné sous le texte, plus petit */
+  .cover.aim.wide .cover-play { width: 110px; height: 34px; border-radius: 17px; font-size: 14px; gap: 6px; }
   .cover.aim .cover-play svg { width: 20px; height: 20px; margin-left: 0; }
   .cover.aim .cover-cd { position: absolute; left: 0; right: 0; top: calc(var(--aim-y, 50%) + 34px); }
   .cover-txt { display: none; }
@@ -321,14 +323,22 @@
   }
   document.getElementById("cover-now").addEventListener("click", uncover);
   function aim() {
-    if (cover.hidden || !TOUCH()) { cover.classList.remove("aim"); return; }
+    if (cover.hidden) return;
     var f = document.querySelector("#player iframe"); if (!f) return;
     var fr = f.getBoundingClientRect(), sr = stage.getBoundingClientRect();
-    var y = fr.top + fr.height / 2 + 198 - sr.top;
+    var cx = fr.left + fr.width / 2 - sr.left, cy = fr.top + fr.height / 2 - sr.top, wide = fr.width >= 700, x, y;
+    if (wide) {
+      // Mesuré sur PC (version anglaise) : bouton 78 px sous le centre, son centre ~118 px à gauche ;
+      // en français le texte est plus long, le bloc s'élargit et le bouton se décale encore à gauche (estimation)
+      x = cx + (/^fr/i.test(navigator.language || "") ? -132 : -118); y = cy + 78;
+    } else { x = cx; y = cy + 198; }
     if (y + 24 > sr.height) y = sr.height - 24;
+    cover.style.setProperty("--aim-x", Math.round(x) + "px");
     cover.style.setProperty("--aim-y", Math.round(y) + "px");
+    cover.classList.toggle("wide", wide);
     cover.classList.add("aim");
   }
+  if (!TOUCH()) startHint.textContent = "Clique sur « Regarder » pour lancer.";
   aim(); var aimTimer = setInterval(function () { if (cover.hidden) clearInterval(aimTimer); else aim(); }, 300);
   function sync() {
     var p = paused();
