@@ -83,7 +83,9 @@
       "start": "2026-12-02T14:00:00Z",
       "event": "ROG Journey Winter 2026",
       "pid": 1818680,
-      "ch": ""
+      "ch": "croissantstrike",
+      "prevPid": 1818679,
+      "prevUntil": "2026-12-02T16:00:55.000Z"
     }
   ],
   "links": [
