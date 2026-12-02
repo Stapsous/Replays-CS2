@@ -10,7 +10,15 @@
       "prevUntil": "2026-12-02T14:32:59.000Z"
     }
   ],
-  "links": [],
+  "links": [
+    {
+      "id": "2026-12-02-prevu",
+      "match": "2026-12-02",
+      "kind": "prevu",
+      "url": "https://www.twitch.tv/videos/2946789467?t=8h22m51s",
+      "createdAt": "2026-12-02T11:43:47.081Z"
+    }
+  ],
   "team": {
     "id": 126944,
     "slug": "1win",
