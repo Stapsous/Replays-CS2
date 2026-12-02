@@ -82,6 +82,9 @@
      10 s après un appui sans démarrage, il s'efface pour laisser voir ce que Twitch demande. */
   .cover { position: absolute; inset: 0; z-index: 3; background: #000; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 16px; pointer-events: none; font-size: 17px; font-weight: 600; }
   .cover[hidden] { display: none; }
+  .cover-play { width: 84px; height: 84px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; }
+  .cover-play svg { width: 40px; height: 40px; margin-left: 4px; }
+  button.main[hidden] { display: none; }
   .cover-cd { font-size: 13px; font-weight: 400; color: rgba(255,255,255,.7); font-variant-numeric: tabular-nums; min-height: 1.4em; }
   .cover-now { pointer-events: auto; position: absolute; right: 12px; bottom: 12px; background: transparent; color: rgba(255,255,255,.6); border: 1px solid rgba(255,255,255,.25); border-radius: 6px; padding: 6px 10px; font-size: 12px; font-weight: 400; }
   .start-hint { width: 100%; max-width: 1280px; margin: 0; text-align: center; color: var(--accent); font-weight: 600; font-size: 14px; }
@@ -133,7 +136,7 @@
 <div class="stage not-started" id="stage" hidden>
   <div id="player"></div>
   <div class="shield" id="shield"></div>
-  <div class="cover" id="cover"><span>Touche la vidéo pour lancer</span><span class="cover-cd" id="cover-cd"></span><button class="cover-now" id="cover-now" type="button">Afficher l'aperçu</button></div>
+  <div class="cover" id="cover"><span class="cover-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg></span><span class="cover-cd" id="cover-cd"></span><button class="cover-now" id="cover-now" type="button">Afficher l'aperçu</button></div>
   <div class="flash" id="flash"></div>
   <div class="stats" id="stats" hidden></div>
   <div class="gate" id="gate"></div>
@@ -307,7 +310,6 @@
     }, 1000);
   }
   document.getElementById("cover-now").addEventListener("click", uncover);
-  if (!TOUCH()) cover.firstChild.textContent = "Clique dans la vidéo pour lancer";
   function sync() {
     var p = paused();
     stage.classList.toggle("is-paused", p);
@@ -317,6 +319,7 @@
     else stage.classList.remove("pass");
     stage.classList.toggle("not-started", !started);
     startHint.hidden = started;
+    playBtn.hidden = !started; // au premier lancement, seul un appui dans la vidéo marche (règle de Twitch)
     gate.textContent = started ? "En pause · clique dans la vidéo pour reprendre"
                                : "Clique dans la vidéo pour lancer (puis sur « Start Watching » si Twitch le demande)";
     playBtn.innerHTML = p ? ICON_PLAY : ICON_PAUSE; playBtn.setAttribute("aria-label", p ? "Lecture" : "Pause");
