@@ -77,6 +77,13 @@
      on agrandit le cadre le temps du lancement, puis il revient en 16:9. */
   .stage.not-started { aspect-ratio: auto; height: max(calc(min(100vw - 32px, 1280px) * 0.5625), 480px); max-height: 85vh; }
   .stage.not-started .gate { display: none; }
+  /* Cache anti-spoiler : l'aperçu de la vidéo choisi par Twitch (le même pour tout le monde) peut montrer une carte
+     avancée. Écran noir tant que la lecture n'a pas démarré ; il laisse passer le toucher vers le lecteur Twitch.
+     10 s après un appui sans démarrage, il s'efface pour laisser voir ce que Twitch demande. */
+  .cover { position: absolute; inset: 0; z-index: 3; background: #000; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 16px; pointer-events: none; font-size: 17px; font-weight: 600; }
+  .cover[hidden] { display: none; }
+  .cover-cd { font-size: 13px; font-weight: 400; color: rgba(255,255,255,.7); font-variant-numeric: tabular-nums; min-height: 1.4em; }
+  .cover-now { pointer-events: auto; position: absolute; right: 12px; bottom: 12px; background: transparent; color: rgba(255,255,255,.6); border: 1px solid rgba(255,255,255,.25); border-radius: 6px; padding: 6px 10px; font-size: 12px; font-weight: 400; }
   .start-hint { width: 100%; max-width: 1280px; margin: 0; text-align: center; color: var(--accent); font-weight: 600; font-size: 14px; }
   .start-hint[hidden] { display: none; }
   .bar { width: 100%; max-width: 1280px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
@@ -126,6 +133,7 @@
 <div class="stage not-started" id="stage" hidden>
   <div id="player"></div>
   <div class="shield" id="shield"></div>
+  <div class="cover" id="cover"><span>Touche la vidéo pour lancer</span><span class="cover-cd" id="cover-cd"></span><button class="cover-now" id="cover-now" type="button">Afficher l'aperçu</button></div>
   <div class="flash" id="flash"></div>
   <div class="stats" id="stats" hidden></div>
   <div class="gate" id="gate"></div>
@@ -281,10 +289,25 @@
       var was = playing; playing = pb === "Playing" || pb === "Buffering";
       if (playing && !started && resumed) setTimeout(function () { flash("Reprise à " + fmt(initial - start), 2500); }, 300);
       if (playing) started = true;
+      if (pb === "Playing") uncover();
       if (was !== playing) { sync(); if (!playing) savePos(); }
     }
   });
   var startHint = document.getElementById("start-hint");
+  // Cache de l'aperçu : retiré quand la vidéo joue vraiment ; compte à rebours de 10 s lancé au premier appui
+  var cover = document.getElementById("cover"), coverCd = document.getElementById("cover-cd"), coverTimer = null;
+  function uncover() { clearInterval(coverTimer); cover.hidden = true; }
+  function coverTap() {
+    if (cover.hidden || coverTimer) return;
+    var left = 10;
+    coverCd.textContent = "Aperçu Twitch affiché dans " + left + " s";
+    coverTimer = setInterval(function () {
+      left--;
+      if (left <= 0) uncover(); else coverCd.textContent = "Aperçu Twitch affiché dans " + left + " s";
+    }, 1000);
+  }
+  document.getElementById("cover-now").addEventListener("click", uncover);
+  if (!TOUCH()) cover.firstChild.textContent = "Clique dans la vidéo pour lancer";
   function sync() {
     var p = paused();
     stage.classList.toggle("is-paused", p);
@@ -300,6 +323,7 @@
     muteBtn.innerHTML = mutedState ? ICON_MUTED : ICON_VOL; muteBtn.setAttribute("aria-label", mutedState ? "Son coupé" : "Son");
   }
   function toggle() {
+    if (!started) coverTap();
     if (paused()) {
       // Twitch ignore play() hors d'un clic dans son lecteur : on tente quand même, et on indique où cliquer
       try { player.play(); } catch (e) {}
@@ -430,7 +454,7 @@
   }
 
   // Garde le focus clavier sur la page même si l'iframe Twitch le prend
-  window.addEventListener("blur", function () { setTimeout(function () { if (document.activeElement && document.activeElement.tagName === "IFRAME") { document.activeElement.blur(); window.focus(); } }, 0); });
+  window.addEventListener("blur", function () { setTimeout(function () { if (document.activeElement && document.activeElement.tagName === "IFRAME") { if (!started) coverTap(); document.activeElement.blur(); window.focus(); } }, 0); });
 
   sync();
 
@@ -560,7 +584,8 @@
     // reparti et bloquait le clic de reprise pendant plusieurs secondes.
     var adv = typeof raw === "number" && lastRaw != null && raw > lastRaw + 0.2 && raw - lastRaw < 3;
     advances = adv ? advances + 1 : 0;
-    if (TOUCH() && adv && advances >= 3 && !playing && Date.now() - pausedAt > 3000) { playing = true; started = true; sync(); }
+    if (TOUCH() && adv && advances >= 3 && !playing && Date.now() - pausedAt > 3000) { playing = true; started = true; uncover(); sync(); }
+    if (adv && advances >= 3 && started) uncover();
     lastRaw = raw;
   }, 500);
   }
