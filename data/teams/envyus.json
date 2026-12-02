@@ -302,6 +302,13 @@
       "url": "https://www.twitch.tv/videos/2946983127?t=1h46m39s",
       "createdAt": "2026-12-02T11:01:55.673Z",
       "unplayed": true
+    },
+    {
+      "id": "2026-12-02-2-prevu",
+      "match": "2026-12-02-2",
+      "kind": "prevu",
+      "url": "https://www.twitch.tv/videos/2946983127?t=3h31m17s",
+      "createdAt": "2026-12-02T14:19:42.599Z"
     }
   ],
   "team": {
