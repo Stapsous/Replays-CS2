@@ -85,6 +85,8 @@
   .cover-play { width: 84px; height: 84px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; }
   .cover-play svg { width: 40px; height: 40px; margin-left: 4px; }
   button.main[hidden] { display: none; }
+  /* Avant le premier lancement, ces commandes ne marchent pas (Twitch exige un appui dans la vidéo) : masquées */
+  .stage.not-started ~ .bar .seek, .stage.not-started ~ .bar #b-restart, .stage.not-started ~ .bar .clock { display: none; }
   .cover-cd { font-size: 13px; font-weight: 400; color: rgba(255,255,255,.7); font-variant-numeric: tabular-nums; min-height: 1.4em; }
   .cover-now { pointer-events: auto; position: absolute; right: 12px; bottom: 12px; background: transparent; color: rgba(255,255,255,.6); border: 1px solid rgba(255,255,255,.25); border-radius: 6px; padding: 6px 10px; font-size: 12px; font-weight: 400; }
   .start-hint { width: 100%; max-width: 1280px; margin: 0; text-align: center; color: var(--accent); font-weight: 600; font-size: 14px; }
