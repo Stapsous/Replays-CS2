@@ -424,6 +424,13 @@
       "map": 3,
       "url": "https://www.twitch.tv/videos/2946057539?t=5h34m50s",
       "createdAt": "2026-12-01T14:19:33.267Z"
+    },
+    {
+      "id": "2026-12-02-prevu",
+      "match": "2026-12-02",
+      "kind": "prevu",
+      "url": "https://www.twitch.tv/videos/2946811569?t=14h25m03s",
+      "createdAt": "2026-12-02T18:17:08.611Z"
     }
   ],
   "team": {
