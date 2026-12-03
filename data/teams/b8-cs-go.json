@@ -121,6 +121,13 @@
       "decoy": true,
       "after": "2026-12-02",
       "done": true
+    },
+    {
+      "key": "2026-12-04",
+      "start": "2026-12-04T18:00:00Z",
+      "event": "ROG Journey Winter 2026",
+      "pid": 1818696,
+      "ch": ""
     }
   ],
   "links": [
