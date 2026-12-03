@@ -648,6 +648,13 @@
       "map": 3,
       "url": "https://www.twitch.tv/videos/2946789467?t=8h21m59s",
       "createdAt": "2026-12-02T09:32:57.697Z"
+    },
+    {
+      "id": "2026-12-03-prevu",
+      "match": "2026-12-03",
+      "kind": "prevu",
+      "url": "https://www.twitch.tv/videos/2947703041?t=7h24m30s",
+      "createdAt": "2026-12-03T10:46:38.460Z"
     }
   ]
 }
