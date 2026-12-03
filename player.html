@@ -430,6 +430,18 @@
     }
   }, { passive: false });
   shield.addEventListener("click", function () { if (!touchUsed) toggle(); });
+  // Téléphone : trou dans la couche invisible, en haut à droite de l'image, pour atteindre la croix des messages
+  // de Twitch (ex. « son désactivé pour droits d'auteur »), qui n'apparaissent que pendant la lecture.
+  // Position mesurée sur un téléphone : croix à ~83 % de la largeur et ~30 % de la hauteur de l'image.
+  function shieldHole() {
+    if (!TOUCH()) { shield.style.clipPath = ""; return; }
+    var r = shield.getBoundingClientRect(); if (!r.width || !r.height) return;
+    var vw = Math.min(r.width, r.height * 16 / 9), vh = vw * 9 / 16, vx = (r.width - vw) / 2, vy = (r.height - vh) / 2;
+    var x1 = Math.round(vx + vw * 0.74), x2 = Math.round(vx + vw * 0.94), y1 = Math.round(vy + vh * 0.12), y2 = Math.round(vy + vh * 0.48);
+    shield.style.clipPath = "polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, " + x1 + "px " + y1 + "px, " + x2 + "px " + y1 + "px, " + x2 + "px " + y2 + "px, " + x1 + "px " + y2 + "px, " + x1 + "px " + y1 + "px)";
+  }
+  window.addEventListener("resize", shieldHole); document.addEventListener("fullscreenchange", shieldHole);
+  setInterval(shieldHole, 1000); shieldHole();
   playBtn.addEventListener("click", toggle);
   [["b-m300", -300], ["b-m60", -60], ["b-m30", -30], ["b-m10", -10], ["b-p10", 10], ["b-p30", 30], ["b-p60", 60], ["b-p300", 300]].forEach(function (b) {
     document.getElementById(b[0]).addEventListener("click", function () { skip(b[1]); });
