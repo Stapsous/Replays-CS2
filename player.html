@@ -51,6 +51,10 @@
   @media (hover: hover) { body.overlay .bar:hover { opacity: 1; } }
   body.overlay .bar button:not(.main), body.overlay .bar select { background: rgba(23, 24, 28, .72); }
   body.overlay .gate { bottom: 96px; }
+  /* Mode théâtre / plein écran : le fond de la barre (posée sur la vidéo) laisse passer les clics, pour atteindre
+     la croix des messages de Twitch en bas au centre ; seuls ses boutons captent les clics */
+  body.overlay .bar { pointer-events: none; }
+  body.overlay .bar > * { pointer-events: auto; }
   body.overlay:not(.show-ui) .stage:not(.is-paused) .shield { cursor: none; }
   @media (prefers-reduced-motion: reduce) { body.overlay .bar { transition: none; } }
   .stage:fullscreen { max-width: none; width: 100vw; height: 100vh; aspect-ratio: auto; border-radius: 0; }
