@@ -250,7 +250,18 @@ for (const m of data.matches) {
   let x = live[m.pid];
   if (x === undefined) x = await matchById(m.pid);
   if (!x) continue;
-  if (!m.ch) { const c = channel(x); if (c) { m.ch = c; changes.push("chaîne " + m.key); } }
+  // Chaîne du match : PandaScore la corrige parfois après coup (ex. PGL -> pgl_cs2 quand deux matchs ont lieu en
+  // parallèle). Si elle change, les liens déjà posés sur l'ancienne chaîne sont refaits sur la nouvelle.
+  { const c = channel(x);
+    if (c && c !== m.ch) {
+      if (m.ch) {
+        const n = data.links.length;
+        data.links = data.links.filter((l) => l.match !== m.key);
+        delete m.prevPid; delete m.prevUntil;
+        console.log("::warning::" + m.key + " : chaîne changée, " + (n - data.links.length) + " lien(s) refait(s)");
+      }
+      m.ch = c; changes.push("chaîne " + m.key);
+    } }
   // Match qui précède sur la même chaîne le même jour, et heure où il est forcément fini (embargo). Le site et les
   // notifications s'en servent pour ne rien révéler de ce match précédent à qui suit aussi son équipe.
   if (m.ch && x.serie_id && x.status === "not_started") {
