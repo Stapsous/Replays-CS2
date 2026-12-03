@@ -442,7 +442,9 @@
     else {
       // PC : le message est un petit bandeau en bas au centre de l'image, croix ~170 px à droite du centre,
       // ~45 px au-dessus du bas. Bande libre en bas au centre (un clic y va à Twitch, qui met aussi en pause).
-      var cx = vx + vw / 2; x1 = Math.max(vx, cx - 220); x2 = Math.min(vx + vw, cx + 260); y1 = vy + vh - 90; y2 = vy + vh;
+      // Quand la souris entre chez Twitch, il remonte le bandeau (place pour ses commandes) : la bande est assez
+      // haute pour que le bandeau reste dedans dans ses deux positions, sinon il fait le yoyo sous la souris.
+      var cx = vx + vw / 2; x1 = Math.max(vx, cx - 220); x2 = Math.min(vx + vw, cx + 260); y1 = vy + vh - 190; y2 = vy + vh;
     }
     x1 = Math.round(x1); x2 = Math.round(x2); y1 = Math.round(y1); y2 = Math.round(y2);
     shield.style.clipPath = "polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, " + x1 + "px " + y1 + "px, " + x2 + "px " + y1 + "px, " + x2 + "px " + y2 + "px, " + x1 + "px " + y2 + "px, " + x1 + "px " + y1 + "px)";
