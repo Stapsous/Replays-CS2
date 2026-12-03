@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: node .github/oneoff/lol-final.mjs
+      - run: node .github/oneoff/diag.mjs
         env:
           PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
@@ -22,4 +22,4 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data && git commit -m "Ajout d'un replay" && { for i in 1 2 3; do git push && break; git pull --rebase; done; }
+          git add data && git diff --cached --quiet || git commit -m "Ajout d'un replay" && { for i in 1 2 3; do git push && break; git pull --rebase; done; }
