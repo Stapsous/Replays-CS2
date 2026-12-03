@@ -120,7 +120,8 @@
       "decoy": true,
       "after": "2026-12-02",
       "prevPid": 1817147,
-      "prevUntil": "2026-12-03T11:30:00.000Z"
+      "prevUntil": "2026-12-03T11:30:00.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -424,7 +425,8 @@
       "match": "2026-12-03-2",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2947703041?t=0h41m20s",
-      "createdAt": "2026-12-03T04:02:33.991Z"
+      "createdAt": "2026-12-03T04:02:33.991Z",
+      "end": "2h50m11s"
     },
     {
       "id": "2026-12-03-2-map1",
@@ -447,8 +449,9 @@
       "match": "2026-12-03-2",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2947703041?t=0h41m20s",
-      "createdAt": "2026-12-03T04:02:33.991Z"
+      "url": "https://www.twitch.tv/videos/2947703041?t=2h50m41s",
+      "createdAt": "2026-12-03T04:02:33.991Z",
+      "unplayed": true
     }
   ],
   "team": {
