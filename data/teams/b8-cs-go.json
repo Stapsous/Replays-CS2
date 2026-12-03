@@ -111,6 +111,16 @@
       "decoy": true,
       "after": "2026-12-01-2",
       "done": true
+    },
+    {
+      "key": "2026-12-03",
+      "start": "2026-12-03T14:00:00Z",
+      "event": "ROG Journey Winter 2026",
+      "pid": 1818687,
+      "ch": "roman",
+      "decoy": true,
+      "after": "2026-12-02",
+      "done": true
     }
   ],
   "links": [
@@ -465,6 +475,38 @@
       "url": "https://www.twitch.tv/videos/2946811569?t=16h54m07s",
       "createdAt": "2026-12-02T18:53:03.969Z",
       "unplayed": true
+    },
+    {
+      "id": "2026-12-03-definitif",
+      "match": "2026-12-03",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2947889760?t=3h28m31s",
+      "createdAt": "2026-12-03T16:46:26.734Z",
+      "end": "6h13m49s"
+    },
+    {
+      "id": "2026-12-03-map1",
+      "match": "2026-12-03",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2947889760?t=3h29m03s",
+      "createdAt": "2026-12-03T16:46:26.734Z"
+    },
+    {
+      "id": "2026-12-03-map2",
+      "match": "2026-12-03",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2947889760?t=4h44m52s",
+      "createdAt": "2026-12-03T16:46:26.734Z"
+    },
+    {
+      "id": "2026-12-03-map3",
+      "match": "2026-12-03",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2947889760?t=5h29m20s",
+      "createdAt": "2026-12-03T16:46:26.734Z"
     }
   ],
   "team": {
