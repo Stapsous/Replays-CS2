@@ -430,14 +430,19 @@
     }
   }, { passive: false });
   shield.addEventListener("click", function () { if (!touchUsed) toggle(); });
-  // Téléphone : trou dans la couche invisible, en haut à droite de l'image, pour atteindre la croix des messages
+  // Trou dans la couche invisible (téléphone : en haut à droite ; PC : en bas au centre), en haut à droite de l'image, pour atteindre la croix des messages
   // de Twitch (ex. « son désactivé pour droits d'auteur »), qui n'apparaissent que pendant la lecture.
   // Position mesurée sur un téléphone : croix à ~83 % de la largeur et ~30 % de la hauteur de l'image.
   function shieldHole() {
-    if (!TOUCH()) { shield.style.clipPath = ""; return; }
     var r = shield.getBoundingClientRect(); if (!r.width || !r.height) return;
-    var vw = Math.min(r.width, r.height * 16 / 9), vh = vw * 9 / 16, vx = (r.width - vw) / 2, vy = (r.height - vh) / 2;
-    var x1 = Math.round(vx + vw * 0.74), x2 = Math.round(vx + vw * 0.94), y1 = Math.round(vy + vh * 0.12), y2 = Math.round(vy + vh * 0.48);
+    var vw = Math.min(r.width, r.height * 16 / 9), vh = vw * 9 / 16, vx = (r.width - vw) / 2, vy = (r.height - vh) / 2, x1, x2, y1, y2;
+    if (TOUCH()) { x1 = vx + vw * 0.74; x2 = vx + vw * 0.94; y1 = vy + vh * 0.12; y2 = vy + vh * 0.48; }
+    else {
+      // PC : le message est un petit bandeau en bas au centre de l'image, croix ~170 px à droite du centre,
+      // ~45 px au-dessus du bas. Bande libre en bas au centre (un clic y va à Twitch, qui met aussi en pause).
+      var cx = vx + vw / 2; x1 = Math.max(vx, cx - 220); x2 = Math.min(vx + vw, cx + 260); y1 = vy + vh - 90; y2 = vy + vh;
+    }
+    x1 = Math.round(x1); x2 = Math.round(x2); y1 = Math.round(y1); y2 = Math.round(y2);
     shield.style.clipPath = "polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, " + x1 + "px " + y1 + "px, " + x2 + "px " + y1 + "px, " + x2 + "px " + y2 + "px, " + x1 + "px " + y2 + "px, " + x1 + "px " + y1 + "px)";
   }
   window.addEventListener("resize", shieldHole); document.addEventListener("fullscreenchange", shieldHole);
