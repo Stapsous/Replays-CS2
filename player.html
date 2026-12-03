@@ -506,7 +506,11 @@
   }
 
   // Garde le focus clavier sur la page même si l'iframe Twitch le prend
-  window.addEventListener("blur", function () { setTimeout(function () { if (document.activeElement && document.activeElement.tagName === "IFRAME") { if (!started) coverTap(); document.activeElement.blur(); window.focus(); } }, 0); });
+  function reclaimFocus() { if (document.activeElement && document.activeElement.tagName === "IFRAME") { if (!started) coverTap(); document.activeElement.blur(); window.focus(); } }
+  window.addEventListener("blur", function () { setTimeout(reclaimFocus, 0); });
+  // Filet : un clic dans une zone libre (croix des messages Twitch) quand le focus était sur la page parente
+  // (liste) donne le focus à Twitch sans déclencher « blur » ici ; les flèches n'arrivaient plus. On le récupère.
+  setInterval(reclaimFocus, 500);
 
   sync();
 
