@@ -655,6 +655,37 @@
       "kind": "prevu",
       "url": "https://www.twitch.tv/videos/2947703041?t=7h24m30s",
       "createdAt": "2026-12-03T10:46:38.460Z"
+    },
+    {
+      "id": "2026-12-03-definitif",
+      "match": "2026-12-03",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2947703041?t=7h26m25s",
+      "createdAt": "2026-12-03T10:51:51.341Z"
+    },
+    {
+      "id": "2026-12-03-map1",
+      "match": "2026-12-03",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2947703041?t=7h26m55s",
+      "createdAt": "2026-12-03T10:51:51.341Z"
+    },
+    {
+      "id": "2026-12-03-map2",
+      "match": "2026-12-03",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2947703041?t=7h26m25s",
+      "createdAt": "2026-12-03T10:51:51.341Z"
+    },
+    {
+      "id": "2026-12-03-map3",
+      "match": "2026-12-03",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2947703041?t=7h26m25s",
+      "createdAt": "2026-12-03T10:51:51.341Z"
     }
   ]
 }
