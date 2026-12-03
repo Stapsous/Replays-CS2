@@ -496,7 +496,13 @@
   });
   function onKey(e) {
     var step = e.ctrlKey ? 300 : e.shiftKey ? 60 : 10;
-    if (e.code === "Space" || e.key === "k") { e.preventDefault(); toggle(); }
+    var tg = e.target && e.target.tagName;
+    // Entrée (bouton central d'une télécommande via Steam Link) et touches multimédia : lecture / pause.
+    // Entrée sur un de nos boutons garde son rôle normal.
+    var enter = e.key === "Enter" && !(tg === "BUTTON" || tg === "SELECT" || tg === "INPUT" || tg === "A");
+    if (e.code === "Space" || e.key === "k" || enter || e.key === "MediaPlayPause") { e.preventDefault(); toggle(); }
+    else if (e.key === "MediaPlay") { if (paused()) toggle(); }
+    else if (e.key === "MediaPause") { if (!paused()) toggle(); }
     else if (e.key === "ArrowRight") { e.preventDefault(); skip(step); }
     else if (e.key === "ArrowLeft") { e.preventDefault(); skip(-step); }
     else if (e.key === "f" || e.key === "F") { fullscreen(); }
