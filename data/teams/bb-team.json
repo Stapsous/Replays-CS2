@@ -1,0 +1,21 @@
+{
+  "matches": [
+    {
+      "key": "2026-12-04",
+      "start": "2026-12-04T11:30:00Z",
+      "event": "PGL Major Singapore 2026",
+      "pid": 1817163,
+      "ch": "pgl",
+      "prevPid": 1817162,
+      "prevUntil": "2026-12-04T14:00:00.000Z"
+    }
+  ],
+  "links": [],
+  "team": {
+    "id": 139564,
+    "slug": "bb-team",
+    "name": "BB Team",
+    "acronym": "BB",
+    "image": "https://cdn-api.pandascore.co/images/team/image/139564/671px_bet_boom_team_2024_allmode.png"
+  }
+}
