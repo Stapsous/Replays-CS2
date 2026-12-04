@@ -1,18 +1,12 @@
-// Diagnostic sans spoiler : chaînes du match et chaîne de la VOD retenue (aucun score, nom ni statut)
+// Diagnostic sans spoiler : programme du jour (adversaire de Vitality masqué, aucun score ni statut)
 const PS = process.env.PANDASCORE_TOKEN;
 const ps = async (p) => (await fetch("https://api.pandascore.co" + p, { headers: { Authorization: "Bearer " + PS } })).json();
-const tok = (await (await fetch("https://id.twitch.tv/oauth2/token?client_id=" + process.env.TWITCH_CLIENT_ID + "&client_secret=" + process.env.TWITCH_CLIENT_SECRET + "&grant_type=client_credentials", { method: "POST" })).json()).access_token;
-const tw = async (p) => (await fetch("https://api.twitch.tv/helix" + p, { headers: { "Client-Id": process.env.TWITCH_CLIENT_ID, Authorization: "Bearer " + tok } })).json();
 const out = (s) => console.log("::notice::" + s);
-for (const id of [1817160, 1817162]) {
-  const [m] = await ps("/csgo/matches?filter[id]=" + id);
-  out(id + " sched " + m.scheduled_at + " streams " + (m.streams_list || []).map((s) => s.raw_url + " main=" + s.main + " off=" + s.official + " " + s.language).join(" | "));
-}
-const v = (await tw("/videos?id=2948610757")).data[0];
-out("vod 2948610757 chaine " + v.user_login + " debut " + v.created_at);
-for (const login of ["pgl", "pgl_cs2", "pgl2", "pglcs2", "pgl_cs", "pgl_cs2_2"]) {
-  const u = (await tw("/users?login=" + login)).data[0];
-  if (!u) continue;
-  const vids = (await tw("/videos?user_id=" + u.id + "&type=archive&first=4")).data;
-  out(login + " : " + vids.map((x) => x.id + " " + x.created_at).join(" | "));
+const [m] = await ps("/csgo/matches?filter[id]=1817160");
+const all = await ps("/csgo/matches?filter[tournament_id]=" + m.tournament_id + "&per_page=100");
+const ch = (x) => ((x.streams_list || []).filter((s) => s.main).map((s) => s.raw_url.split("/").pop()).join(",")) || "?";
+for (const x of all.filter((x) => (x.scheduled_at || "").startsWith("2026-12-04")).sort((a, b) => a.scheduled_at.localeCompare(b.scheduled_at))) {
+  const vit = (x.opponents || []).some((o) => o.opponent.id === 3455);
+  const name = vit ? "Vitality vs ?" : (x.opponents || []).map((o) => o.opponent.acronym || o.opponent.name).join(" vs ");
+  out(x.id + " · " + name + " · prévu " + x.scheduled_at.slice(11, 16) + " · début " + (x.begin_at || "-").slice(11, 16) + " UTC · chaîne " + ch(x));
 }
