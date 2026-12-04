@@ -125,7 +125,8 @@
       "decoy": true,
       "after": "2026-12-03",
       "prevPid": 1817160,
-      "prevUntil": "2026-12-04T12:10:26.000Z"
+      "prevUntil": "2026-12-04T12:10:26.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -475,7 +476,8 @@
       "match": "2026-12-04",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2948610757?t=7h41m41s",
-      "createdAt": "2026-12-04T11:10:34.349Z"
+      "createdAt": "2026-12-04T11:10:34.349Z",
+      "end": "10h37m32s"
     },
     {
       "id": "2026-12-04-map1",
@@ -498,7 +500,7 @@
       "match": "2026-12-04",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2948610757?t=7h41m41s",
+      "url": "https://www.twitch.tv/videos/2948610757?t=9h47m08s",
       "createdAt": "2026-12-04T11:10:34.349Z"
     }
   ],
