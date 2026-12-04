@@ -220,7 +220,8 @@
       "start": "2026-12-04T04:00:00Z",
       "event": "PGL Major Singapore 2026",
       "pid": 1817159,
-      "ch": "pgl_cs2"
+      "ch": "pgl_cs2",
+      "done": true
     }
   ],
   "links": [
@@ -1014,7 +1015,8 @@
       "match": "2026-12-04",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2948613048?t=0h33m33s",
-      "createdAt": "2026-12-04T04:05:38.408Z"
+      "createdAt": "2026-12-04T04:05:38.408Z",
+      "end": "4h01m51s"
     },
     {
       "id": "2026-12-04-map1",
@@ -1037,7 +1039,7 @@
       "match": "2026-12-04",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2948613048?t=0h33m33s",
+      "url": "https://www.twitch.tv/videos/2948613048?t=3h17m04s",
       "createdAt": "2026-12-04T04:05:38.408Z"
     }
   ],
