@@ -133,6 +133,13 @@
       "after": "2026-12-03-2",
       "prevPid": 1817160,
       "prevUntil": "2026-12-04T11:30:00.000Z"
+    },
+    {
+      "key": "2026-12-04-2",
+      "start": "2026-12-04T22:00:00Z",
+      "event": "ESL Challenger League South America Cup #4 season 52 2026",
+      "pid": 1848586,
+      "ch": ""
     }
   ],
   "links": [
