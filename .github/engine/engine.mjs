@@ -253,7 +253,7 @@ for (const m of data.matches) {
   // Chaîne du match : PandaScore la corrige parfois après coup (ex. PGL -> pgl_cs2 quand deux matchs ont lieu en
   // parallèle). Si elle change, les liens déjà posés sur l'ancienne chaîne sont refaits sur la nouvelle.
   { const c = channel(x);
-    if (c && c !== m.ch) {
+    if (c && c !== m.ch && !m.chFixed) { // chFixed : chaîne corrigée à la main (PandaScore se trompait)
       if (m.ch) {
         const n = data.links.length;
         data.links = data.links.filter((l) => l.match !== m.key);
