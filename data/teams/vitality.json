@@ -136,8 +136,7 @@
       "start": "2026-12-04T07:10:00Z",
       "event": "PGL Major Singapore 2026",
       "pid": 1817160,
-      "ch": "pgl_cs2",
-      "chFixed": true
+      "ch": "pgl"
     }
   ],
   "links": [
@@ -700,7 +699,7 @@
       "id": "2026-12-04-definitif",
       "match": "2026-12-04",
       "kind": "definitif",
-      "url": "https://www.twitch.tv/videos/2948613048?t=3h41m37s",
+      "url": "https://www.twitch.tv/videos/2948610757?t=3h45m11s",
       "createdAt": "2026-12-04T07:11:59.954Z"
     },
     {
@@ -708,7 +707,7 @@
       "match": "2026-12-04",
       "kind": "map",
       "map": 1,
-      "url": "https://www.twitch.tv/videos/2948613048?t=3h42m07s",
+      "url": "https://www.twitch.tv/videos/2948610757?t=3h45m41s",
       "createdAt": "2026-12-04T07:11:59.954Z"
     },
     {
@@ -716,7 +715,7 @@
       "match": "2026-12-04",
       "kind": "map",
       "map": 2,
-      "url": "https://www.twitch.tv/videos/2948613048?t=4h57m27s",
+      "url": "https://www.twitch.tv/videos/2948610757?t=5h01m01s",
       "createdAt": "2026-12-04T07:11:59.954Z"
     },
     {
@@ -724,7 +723,7 @@
       "match": "2026-12-04",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2948613048?t=3h41m37s",
+      "url": "https://www.twitch.tv/videos/2948610757?t=3h45m11s",
       "createdAt": "2026-12-04T07:11:59.954Z"
     }
   ],
