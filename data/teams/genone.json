@@ -301,7 +301,8 @@
       "start": "2026-12-05T09:00:00Z",
       "event": "CCT Europe Series #15 2026",
       "pid": 1818316,
-      "ch": "bolt_ru"
+      "ch": "bolt_ru",
+      "done": true
     }
   ],
   "links": [
@@ -688,7 +689,8 @@
       "match": "2026-12-05",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2949729366?t=0h21m56s",
-      "createdAt": "2026-12-05T09:07:56.060Z"
+      "createdAt": "2026-12-05T09:07:56.060Z",
+      "end": "2h40m32s"
     },
     {
       "id": "2026-12-05-map1",
@@ -711,8 +713,9 @@
       "match": "2026-12-05",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2949729366?t=0h21m56s",
-      "createdAt": "2026-12-05T09:07:56.060Z"
+      "url": "https://www.twitch.tv/videos/2949729366?t=2h41m02s",
+      "createdAt": "2026-12-05T09:07:56.060Z",
+      "unplayed": true
     }
   ],
   "team": {
