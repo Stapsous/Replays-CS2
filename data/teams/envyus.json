@@ -113,7 +113,7 @@
       "start": "2026-12-05T11:00:00Z",
       "event": "ROG Journey Winter 2026",
       "pid": 1818697,
-      "ch": "streamcast_cs",
+      "ch": "babywokwok",
       "decoy": true,
       "after": "2026-12-04"
     }
@@ -440,32 +440,32 @@
       "id": "2026-12-05-definitif",
       "match": "2026-12-05",
       "kind": "definitif",
-      "url": "https://www.twitch.tv/videos/2949778338?t=0h22m12s",
-      "createdAt": "2026-12-05T11:01:43.705Z"
+      "url": "https://www.twitch.tv/videos/2948761279?t=26h00m23s",
+      "createdAt": "2026-12-05T11:06:56.206Z"
     },
     {
       "id": "2026-12-05-map1",
       "match": "2026-12-05",
       "kind": "map",
       "map": 1,
-      "url": "https://www.twitch.tv/videos/2949778338?t=0h22m45s",
-      "createdAt": "2026-12-05T11:01:43.705Z"
+      "url": "https://www.twitch.tv/videos/2948761279?t=26h00m56s",
+      "createdAt": "2026-12-05T11:06:56.206Z"
     },
     {
       "id": "2026-12-05-map2",
       "match": "2026-12-05",
       "kind": "map",
       "map": 2,
-      "url": "https://www.twitch.tv/videos/2949778338?t=0h22m12s",
-      "createdAt": "2026-12-05T11:01:43.705Z"
+      "url": "https://www.twitch.tv/videos/2948761279?t=26h00m23s",
+      "createdAt": "2026-12-05T11:06:56.206Z"
     },
     {
       "id": "2026-12-05-map3",
       "match": "2026-12-05",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2949778338?t=0h22m12s",
-      "createdAt": "2026-12-05T11:01:43.705Z"
+      "url": "https://www.twitch.tv/videos/2948761279?t=26h00m23s",
+      "createdAt": "2026-12-05T11:06:56.206Z"
     }
   ],
   "team": {
