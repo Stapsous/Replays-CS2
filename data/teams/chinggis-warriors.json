@@ -131,11 +131,11 @@
       "start": "2026-12-05T08:30:00Z",
       "event": "PGL Major Singapore 2026",
       "pid": 1817166,
-      "ch": "pgl",
+      "ch": "pgl_cs2",
       "decoy": true,
       "after": "2026-12-04",
-      "prevPid": 1817167,
-      "prevUntil": "2026-12-05T11:02:26.000Z"
+      "prevPid": 1817168,
+      "prevUntil": "2026-12-05T11:03:02.000Z"
     }
   ],
   "links": [
