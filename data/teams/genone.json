@@ -303,6 +303,13 @@
       "pid": 1818316,
       "ch": "bolt_ru",
       "done": true
+    },
+    {
+      "key": "2026-12-06",
+      "start": "2026-12-06T12:00:00Z",
+      "event": "CCT Europe Series #15 2026",
+      "pid": 1818321,
+      "ch": ""
     }
   ],
   "links": [
