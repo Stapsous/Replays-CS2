@@ -135,7 +135,8 @@
       "start": "2026-12-05T14:00:00Z",
       "event": "ROG Journey Winter 2026",
       "pid": 1818698,
-      "ch": ""
+      "ch": "",
+      "done": true
     }
   ],
   "links": [
