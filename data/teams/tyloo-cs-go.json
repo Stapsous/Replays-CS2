@@ -122,7 +122,7 @@
       "start": "2026-12-06T14:00:00Z",
       "event": "ESL Challenger League Asia Cup #4 season 52 2026",
       "pid": 1848627,
-      "ch": ""
+      "ch": "trisscary"
     }
   ],
   "links": [
@@ -509,6 +509,37 @@
       "kind": "prevu",
       "url": "https://www.twitch.tv/videos/2940408141?t=214h12m01s",
       "createdAt": "2026-12-04T14:00:53.892Z"
+    },
+    {
+      "id": "2026-12-06-definitif",
+      "match": "2026-12-06",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2950417767?t=15h59m09s",
+      "createdAt": "2026-12-06T15:25:17.861Z"
+    },
+    {
+      "id": "2026-12-06-map1",
+      "match": "2026-12-06",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2950417767?t=15h59m39s",
+      "createdAt": "2026-12-06T15:25:17.861Z"
+    },
+    {
+      "id": "2026-12-06-map2",
+      "match": "2026-12-06",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2950417767?t=17h10m08s",
+      "createdAt": "2026-12-06T15:25:17.861Z"
+    },
+    {
+      "id": "2026-12-06-map3",
+      "match": "2026-12-06",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2950417767?t=15h59m09s",
+      "createdAt": "2026-12-06T15:25:17.861Z"
     }
   ],
   "team": {
