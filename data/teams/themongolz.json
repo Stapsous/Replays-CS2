@@ -187,6 +187,15 @@
       "decoy": true,
       "after": "2026-12-05",
       "done": true
+    },
+    {
+      "key": "2026-12-10",
+      "start": "2026-12-10T09:00:00Z",
+      "event": "PGL Major Singapore 2026",
+      "pid": 1817176,
+      "ch": "pgl",
+      "decoy": true,
+      "after": "2026-12-06"
     }
   ],
   "links": [
