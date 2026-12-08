@@ -157,7 +157,8 @@
       "start": "2026-12-07T22:00:00Z",
       "event": "ESL Challenger League South America Cup #4 season 52 2026",
       "pid": 1848603,
-      "ch": "trisscary"
+      "ch": "trisscary",
+      "done": true
     }
   ],
   "links": [
@@ -612,7 +613,8 @@
       "match": "2026-12-07",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2952116974?t=4h30m12s",
-      "createdAt": "2026-12-07T22:05:17.113Z"
+      "createdAt": "2026-12-07T22:05:17.113Z",
+      "end": "7h22m30s"
     },
     {
       "id": "2026-12-07-map1",
@@ -635,7 +637,7 @@
       "match": "2026-12-07",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2952116974?t=4h30m12s",
+      "url": "https://www.twitch.tv/videos/2952116974?t=6h43m21s",
       "createdAt": "2026-12-07T22:05:17.113Z"
     }
   ],
