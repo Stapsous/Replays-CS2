@@ -130,7 +130,8 @@
       "start": "2026-12-08T14:10:00Z",
       "event": "ESL Challenger League Asia Cup #4 season 52 2026",
       "pid": 1848629,
-      "ch": "eslcsb"
+      "ch": "eslcsb",
+      "done": true
     }
   ],
   "links": [
@@ -563,7 +564,8 @@
       "match": "2026-12-08",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2952860596?t=0h48m05s",
-      "createdAt": "2026-12-08T14:17:32.063Z"
+      "createdAt": "2026-12-08T14:17:32.063Z",
+      "end": "2h27m24s"
     },
     {
       "id": "2026-12-08-map1",
@@ -586,8 +588,9 @@
       "match": "2026-12-08",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2952860596?t=0h48m05s",
-      "createdAt": "2026-12-08T14:17:32.063Z"
+      "url": "https://www.twitch.tv/videos/2952860596?t=2h27m54s",
+      "createdAt": "2026-12-08T14:17:32.063Z",
+      "unplayed": true
     }
   ],
   "team": {
