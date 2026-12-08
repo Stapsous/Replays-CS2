@@ -132,6 +132,13 @@
       "pid": 1848629,
       "ch": "eslcsb",
       "done": true
+    },
+    {
+      "key": "2026-12-10",
+      "start": "2026-12-10T14:00:00Z",
+      "event": "ESL Challenger League Asia Cup #4 season 52 2026",
+      "pid": 1848643,
+      "ch": ""
     }
   ],
   "links": [
