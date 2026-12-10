@@ -327,7 +327,8 @@
       "start": "2026-12-10T12:30:00Z",
       "event": "CCT Europe Series #16 2026",
       "pid": 1832153,
-      "ch": ""
+      "ch": "jester_andrew",
+      "done": true
     }
   ],
   "links": [
@@ -806,6 +807,39 @@
       "url": "https://www.twitch.tv/videos/2951882859?t=4h36m57s",
       "unplayed": true,
       "createdAt": "2026-12-07T15:36:36.672Z"
+    },
+    {
+      "id": "2026-12-10-definitif",
+      "match": "2026-12-10",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2954576273?t=3h36m02s",
+      "createdAt": "2026-12-10T14:08:44.748Z",
+      "end": "5h14m59s"
+    },
+    {
+      "id": "2026-12-10-map1",
+      "match": "2026-12-10",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2954576273?t=3h36m35s",
+      "createdAt": "2026-12-10T14:08:44.748Z"
+    },
+    {
+      "id": "2026-12-10-map2",
+      "match": "2026-12-10",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2954576273?t=4h22m00s",
+      "createdAt": "2026-12-10T14:08:44.748Z"
+    },
+    {
+      "id": "2026-12-10-map3",
+      "match": "2026-12-10",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2954576273?t=5h15m29s",
+      "unplayed": true,
+      "createdAt": "2026-12-10T14:08:44.748Z"
     }
   ],
   "team": {
