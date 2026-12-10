@@ -329,6 +329,15 @@
       "pid": 1832153,
       "ch": "jester_andrew",
       "done": true
+    },
+    {
+      "key": "2026-12-11",
+      "start": "2026-12-11T09:00:00Z",
+      "event": "CCT Europe Series #16 2026",
+      "pid": 1832156,
+      "ch": "",
+      "decoy": true,
+      "after": "2026-12-10"
     }
   ],
   "links": [
