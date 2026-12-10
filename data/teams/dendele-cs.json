@@ -173,7 +173,8 @@
       "start": "2026-12-09T22:00:00Z",
       "event": "ESL Challenger League South America Cup #4 season 52 2026",
       "pid": 1848606,
-      "ch": "watchfultvb"
+      "ch": "watchfultvb",
+      "done": true
     }
   ],
   "links": [
@@ -700,7 +701,8 @@
       "match": "2026-12-09",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2954140938?t=0h33m20s",
-      "createdAt": "2026-12-09T22:19:49.205Z"
+      "createdAt": "2026-12-09T22:19:49.205Z",
+      "end": "3h48m00s"
     },
     {
       "id": "2026-12-09-map1",
@@ -723,7 +725,7 @@
       "match": "2026-12-09",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2954140938?t=0h33m20s",
+      "url": "https://www.twitch.tv/videos/2954140938?t=2h53m36s",
       "createdAt": "2026-12-09T22:19:49.205Z"
     }
   ],
