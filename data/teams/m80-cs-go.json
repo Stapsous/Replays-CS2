@@ -157,6 +157,13 @@
       "decoy": true,
       "after": "2026-12-06",
       "done": true
+    },
+    {
+      "key": "2026-12-17",
+      "start": "2026-12-17T11:00:00Z",
+      "event": "Roman Imperium Cup Season 10 2026",
+      "pid": 1865615,
+      "ch": "roman"
     }
   ],
   "links": [
