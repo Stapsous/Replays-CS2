@@ -163,6 +163,13 @@
       "decoy": true,
       "after": "2026-12-06",
       "done": true
+    },
+    {
+      "key": "2026-12-25",
+      "start": "2026-12-25T03:00:00Z",
+      "event": "VOID Masters 2026",
+      "pid": 1865905,
+      "ch": ""
     }
   ],
   "links": [
