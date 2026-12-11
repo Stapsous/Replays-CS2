@@ -339,6 +339,15 @@
       "decoy": true,
       "after": "2026-12-10",
       "done": true
+    },
+    {
+      "key": "2026-12-12",
+      "start": "2026-12-12T09:00:00Z",
+      "event": "CCT Europe Series #16 2026",
+      "pid": 1832163,
+      "ch": "",
+      "decoy": true,
+      "after": "2026-12-11"
     }
   ],
   "links": [
