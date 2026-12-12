@@ -115,7 +115,8 @@
       "start": "2026-12-12T12:10:00Z",
       "event": "PGL Major Singapore 2026",
       "pid": 1817178,
-      "ch": "pgl"
+      "ch": "pgl",
+      "done": true
     }
   ],
   "links": [
@@ -491,7 +492,8 @@
       "match": "2026-12-12",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2956434876?t=4h08m50s",
-      "createdAt": "2026-12-12T12:10:39.898Z"
+      "createdAt": "2026-12-12T12:10:39.898Z",
+      "end": "6h10m42s"
     },
     {
       "id": "2026-12-12-map1",
@@ -514,8 +516,9 @@
       "match": "2026-12-12",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2956434876?t=4h08m50s",
-      "createdAt": "2026-12-12T12:10:39.898Z"
+      "url": "https://www.twitch.tv/videos/2956434876?t=6h11m12s",
+      "createdAt": "2026-12-12T12:10:39.898Z",
+      "unplayed": true
     }
   ],
   "team": {
