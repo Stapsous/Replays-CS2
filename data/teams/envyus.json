@@ -142,7 +142,8 @@
       "pid": 1832160,
       "ch": "jester_andrew",
       "prevPid": 1832163,
-      "prevUntil": "2026-12-12T14:10:00.000Z"
+      "prevUntil": "2026-12-12T14:10:00.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -541,7 +542,8 @@
       "match": "2026-12-12",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2956456710?t=3h43m27s",
-      "createdAt": "2026-12-12T12:41:32.373Z"
+      "createdAt": "2026-12-12T12:41:32.373Z",
+      "end": "5h31m16s"
     },
     {
       "id": "2026-12-12-map1",
@@ -564,8 +566,9 @@
       "match": "2026-12-12",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2956456710?t=3h43m27s",
-      "createdAt": "2026-12-12T12:41:32.373Z"
+      "url": "https://www.twitch.tv/videos/2956456710?t=5h31m46s",
+      "createdAt": "2026-12-12T12:41:32.373Z",
+      "unplayed": true
     }
   ],
   "team": {
