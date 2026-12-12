@@ -144,6 +144,13 @@
       "prevPid": 1832163,
       "prevUntil": "2026-12-12T14:10:00.000Z",
       "done": true
+    },
+    {
+      "key": "2026-12-13",
+      "start": "2026-12-13T11:00:00Z",
+      "event": "CCT Europe Series #16 2026",
+      "pid": 1832166,
+      "ch": ""
     }
   ],
   "links": [
