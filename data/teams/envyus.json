@@ -140,7 +140,9 @@
       "start": "2026-12-12T12:45:00Z",
       "event": "CCT Europe Series #16 2026",
       "pid": 1832160,
-      "ch": ""
+      "ch": "jester_andrew",
+      "prevPid": 1832163,
+      "prevUntil": "2026-12-12T14:10:00.000Z"
     }
   ],
   "links": [
