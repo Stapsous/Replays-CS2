@@ -3,6 +3,7 @@
 // Ne révèle jamais score, adversaire, phase ni nombre de cartes.
 import fs from "node:fs";
 import admin from "firebase-admin";
+import * as whatsapp from "./whatsapp.mjs";
 
 const SITE = "https://stapsous.github.io/Replays-CS2/";
 const MIN = 60000, H = 60 * MIN;
@@ -37,7 +38,7 @@ function once(t, key, msg) {
   const k = K(t, key);
   if (sent[k]) return false;
   sent[k] = now; dirty = true;
-  if (msg && meta.init && teamsInit[t.slug]) queue.push({ ...msg, team: t.slug });
+  if (msg && meta.init && teamsInit[t.slug]) queue.push({ ...msg, team: t.slug, key: k });
   return true;
 }
 function playerLink(t, url) {
@@ -135,7 +136,7 @@ if (process.env.NOTIFY_TEST === "true") queue.push({ type: "test", body: "Test :
 
 // 3. Envoi aux appareils abonnés, selon les équipes suivies et les choix de chaque compte
 let devices = 0, sentCount = 0, failCount = 0;
-if (queue.length) {
+if (queue.length) try {
   const users = await db.collection("users").get();
   for (const doc of users.docs) {
     const d = doc.data(), prefs = d.notif || {}, tokens = Object.keys(d.tokens || {});
@@ -174,9 +175,30 @@ if (queue.length) {
     }
   }
 }
+catch (e) { console.log("::warning::envoi Firebase interrompu : " + e.message); }
 console.log("::notice::ok · équipes " + teams.length + " · appareils " + devices + " · envoyés " + sentCount + " · échecs " + failCount + " · file " + queue.map((q) => q.type).join(","));
 
+// 4. WhatsApp (CallMeBot), pour le seul propriétaire : mêmes alertes, mêmes règles que pour un compte
+// qui suivrait les équipes CALLMEBOT_TEAMS. Les alertes retenues sont notées comme envoyées AVANT l'envoi
+// (enregistrées avec l'état ci-dessous) : un passage relancé ou interrompu ne peut pas les renvoyer.
+const wa = whatsapp.config();
+let waMsgs = [];
+if (wa.enabled && queue.length) {
+  try {
+    const waPids = new Set();
+    for (const t of teams) if (wa.teams.includes(t.slug)) for (const m of t.data.matches || []) if (m.pid) waPids.add(m.pid);
+    waMsgs = whatsapp.select(queue, wa, waPids, sent);
+    for (const msg of waMsgs) { sent[whatsapp.stateKey(msg)] = now; dirty = true; }
+  } catch (e) { console.log("::warning::WhatsApp : sélection impossible : " + e.message); waMsgs = []; }
+} else if (!wa.enabled && queue.length) console.log("WhatsApp : secrets CallMeBot absents, envoi sauté");
+
+let saved = true;
 if (dirty) {
   for (const k of Object.keys(sent)) if (now - sent[k] > 60 * 24 * H) delete sent[k];
-  await metaRef.set({ init: true, sent, teamsInit });
+  try { await metaRef.set({ init: true, sent, teamsInit }); } catch (e) { saved = false; console.log("::warning::état non enregistré : " + e.message); }
+}
+// Sans état enregistré, on n'envoie rien sur WhatsApp : le passage suivant reprendra ces alertes une seule fois
+if (waMsgs.length && saved) {
+  const st = await whatsapp.sendAll(waMsgs, wa);
+  console.log("::notice::WhatsApp · envoyés " + st.sent + " · échecs " + st.failed);
 }

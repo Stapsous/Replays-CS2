@@ -11,6 +11,10 @@ on:
         description: "Envoyer une notification de test (passage unique)"
         type: boolean
         default: false
+      whatsapp_test:
+        description: "Envoyer un message WhatsApp de test (CallMeBot), passage unique"
+        type: boolean
+        default: false
       recheck:
         description: "Recalculer les liens d'un match (clé), sans rien écrire (passage unique)"
         type: string
@@ -39,22 +43,38 @@ jobs:
           done
           echo "other=$n" >> "$GITHUB_OUTPUT"; echo "autres passages actifs : $n"
       - uses: actions/checkout@v5
-        if: steps.busy.outputs.other == '0' || inputs.test || inputs.recheck != ''
+        if: steps.busy.outputs.other == '0' || inputs.test || inputs.whatsapp_test || inputs.recheck != ''
       - uses: actions/setup-node@v5
-        if: steps.busy.outputs.other == '0' || inputs.test || inputs.recheck != ''
+        if: steps.busy.outputs.other == '0' || inputs.test || inputs.whatsapp_test || inputs.recheck != ''
         with:
           node-version: 22
       - name: Dépendances
-        if: steps.busy.outputs.other == '0' || inputs.test || inputs.recheck != ''
+        if: steps.busy.outputs.other == '0' || inputs.test || inputs.whatsapp_test || inputs.recheck != ''
         run: npm install --no-save --prefix .github/notify firebase-admin@12 && ln -s ../notify/node_modules .github/engine/node_modules
       - name: Passage unique (test ou contrôle)
-        if: inputs.test || inputs.recheck != ''
+        if: inputs.test || inputs.whatsapp_test || inputs.recheck != ''
         env:
           NOTIFY_TEST: ${{ inputs.test }}
           ENGINE_RECHECK: ${{ inputs.recheck }}
+          # Une vraie alerte apparue pendant un passage de test part aussi sur WhatsApp (sinon elle serait perdue)
+          CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          CALLMEBOT_TEAMS: ${{ vars.CALLMEBOT_TEAMS }}
+          CALLMEBOT_TYPES: ${{ vars.CALLMEBOT_TYPES }}
         run: |
           if [ -n "$ENGINE_RECHECK" ]; then node .github/engine/engine.mjs; fi
           if [ "$NOTIFY_TEST" = "true" ]; then node .github/notify/notify.mjs; fi
+      - name: Test WhatsApp (manuel uniquement)
+        if: inputs.whatsapp_test
+        env:
+          CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+        run: node .github/notify/whatsapp-test.mjs
       - name: Boucle (matchs, liens, notifications)
-        if: steps.busy.outputs.other == '0' && !inputs.test && inputs.recheck == ''
+        if: steps.busy.outputs.other == '0' && !inputs.test && !inputs.whatsapp_test && inputs.recheck == ''
+        env:
+          CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          CALLMEBOT_TEAMS: ${{ vars.CALLMEBOT_TEAMS }}
+          CALLMEBOT_TYPES: ${{ vars.CALLMEBOT_TYPES }}
         run: .github/engine/loop.sh

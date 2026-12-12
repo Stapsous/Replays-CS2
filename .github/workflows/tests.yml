@@ -1,0 +1,21 @@
+name: Tests notifications
+on:
+  pull_request:
+    paths: [".github/notify/**", ".github/workflows/automate.yml"]
+  push:
+    branches: [main]
+    paths: [".github/notify/**"]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Syntaxe
+        run: for f in .github/notify/*.mjs .github/engine/*.mjs; do node --check "$f"; done
+      - name: Tests WhatsApp (fetch simulé, aucun envoi réel)
+        run: node --test .github/notify/whatsapp.test.mjs
