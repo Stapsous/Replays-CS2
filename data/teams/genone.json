@@ -345,7 +345,7 @@
       "start": "2026-12-12T09:00:00Z",
       "event": "CCT Europe Series #16 2026",
       "pid": 1832163,
-      "ch": "",
+      "ch": "jester_andrew",
       "decoy": true,
       "after": "2026-12-11"
     }
@@ -892,6 +892,13 @@
       "url": "https://www.twitch.tv/videos/2955482559?t=2h23m15s",
       "createdAt": "2026-12-11T09:07:13.212Z",
       "unplayed": true
+    },
+    {
+      "id": "2026-12-12-prevu",
+      "match": "2026-12-12",
+      "kind": "prevu",
+      "url": "https://www.twitch.tv/videos/2956456710?t=0h04m10s",
+      "createdAt": "2026-12-12T09:05:23.037Z"
     }
   ],
   "team": {
