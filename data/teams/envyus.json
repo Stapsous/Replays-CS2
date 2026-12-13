@@ -158,7 +158,9 @@
       "start": "2026-12-13T17:45:00Z",
       "event": "CCT Europe Series #16 2026",
       "pid": 1832168,
-      "ch": ""
+      "ch": "nagu_fr",
+      "prevPid": 1832166,
+      "prevUntil": "2026-12-13T19:09:12.000Z"
     }
   ],
   "links": [
