@@ -254,6 +254,15 @@
       "decoy": true,
       "after": "2026-12-06",
       "done": true
+    },
+    {
+      "key": "2026-12-14",
+      "start": "2026-12-14T00:00:00Z",
+      "event": "Punto Gamers Cup Season 2 2026",
+      "pid": 1871679,
+      "ch": "puntogamers_",
+      "prevPid": 1871762,
+      "prevUntil": "2026-12-14T00:00:00.000Z"
     }
   ],
   "links": [
