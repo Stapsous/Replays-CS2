@@ -1034,6 +1034,53 @@
       "kind": "prevu",
       "url": "https://www.twitch.tv/videos/2957376109?t=5h03m35s",
       "createdAt": "2026-12-13T10:31:20.000Z"
+    },
+    {
+      "id": "2026-12-13-definitif",
+      "match": "2026-12-13",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2957376109?t=5h27m42s",
+      "createdAt": "2026-12-13T10:57:00.389Z"
+    },
+    {
+      "id": "2026-12-13-map1",
+      "match": "2026-12-13",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2957376109?t=5h28m12s",
+      "createdAt": "2026-12-13T10:57:00.389Z"
+    },
+    {
+      "id": "2026-12-13-map2",
+      "match": "2026-12-13",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2957376109?t=5h27m42s",
+      "createdAt": "2026-12-13T10:57:00.389Z"
+    },
+    {
+      "id": "2026-12-13-map3",
+      "match": "2026-12-13",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2957376109?t=5h27m42s",
+      "createdAt": "2026-12-13T10:57:00.389Z"
+    },
+    {
+      "id": "2026-12-13-map4",
+      "match": "2026-12-13",
+      "kind": "map",
+      "map": 4,
+      "url": "https://www.twitch.tv/videos/2957376109?t=5h27m42s",
+      "createdAt": "2026-12-13T10:57:00.389Z"
+    },
+    {
+      "id": "2026-12-13-map5",
+      "match": "2026-12-13",
+      "kind": "map",
+      "map": 5,
+      "url": "https://www.twitch.tv/videos/2957376109?t=5h27m42s",
+      "createdAt": "2026-12-13T10:57:00.389Z"
     }
   ],
   "team": {
