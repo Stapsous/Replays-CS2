@@ -349,6 +349,13 @@
       "decoy": true,
       "after": "2026-12-11",
       "done": true
+    },
+    {
+      "key": "2026-12-15",
+      "start": "2026-12-15T09:00:00Z",
+      "event": "European Pro League Season 11 2026",
+      "pid": 1856455,
+      "ch": ""
     }
   ],
   "links": [
