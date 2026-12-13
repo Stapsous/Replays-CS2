@@ -356,6 +356,15 @@
       "event": "European Pro League Season 11 2026",
       "pid": 1856455,
       "ch": ""
+    },
+    {
+      "key": "2026-12-13",
+      "start": "2026-12-13T17:30:00Z",
+      "event": "CCT Europe Series #16 2026",
+      "pid": 1832168,
+      "ch": "",
+      "decoy": true,
+      "after": "2026-12-12"
     }
   ],
   "links": [

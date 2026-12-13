@@ -150,7 +150,15 @@
       "start": "2026-12-13T14:00:00Z",
       "event": "CCT Europe Series #16 2026",
       "pid": 1832166,
-      "ch": "nagu_fr"
+      "ch": "nagu_fr",
+      "done": true
+    },
+    {
+      "key": "2026-12-13-2",
+      "start": "2026-12-13T17:30:00Z",
+      "event": "CCT Europe Series #16 2026",
+      "pid": 1832168,
+      "ch": ""
     }
   ],
   "links": [
@@ -582,7 +590,8 @@
       "match": "2026-12-13",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2956455689?t=29h15m52s",
-      "createdAt": "2026-12-13T14:17:40.995Z"
+      "createdAt": "2026-12-13T14:17:40.995Z",
+      "end": "32h25m35s"
     },
     {
       "id": "2026-12-13-map1",
@@ -605,7 +614,7 @@
       "match": "2026-12-13",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2956455689?t=29h15m52s",
+      "url": "https://www.twitch.tv/videos/2956455689?t=31h41m22s",
       "createdAt": "2026-12-13T14:17:40.995Z"
     }
   ],
