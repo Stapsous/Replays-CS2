@@ -165,6 +165,13 @@
       "decoy": true,
       "after": "2026-12-06",
       "done": true
+    },
+    {
+      "key": "2026-12-17",
+      "start": "2026-12-17T22:00:00Z",
+      "event": "ESL Challenger League South America Finals season 52 2026",
+      "pid": 1871166,
+      "ch": ""
     }
   ],
   "links": [
