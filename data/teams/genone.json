@@ -355,7 +355,8 @@
       "start": "2026-12-15T09:00:00Z",
       "event": "European Pro League Season 11 2026",
       "pid": 1856455,
-      "ch": "titaanitv"
+      "ch": "titaanitv",
+      "done": true
     },
     {
       "key": "2026-12-13",
@@ -996,7 +997,8 @@
       "match": "2026-12-15",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2958469823?t=21h55m13s",
-      "createdAt": "2026-12-15T09:15:22.384Z"
+      "createdAt": "2026-12-15T09:15:22.384Z",
+      "end": "23h28m51s"
     },
     {
       "id": "2026-12-15-map1",
@@ -1019,8 +1021,9 @@
       "match": "2026-12-15",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2958469823?t=21h55m13s",
-      "createdAt": "2026-12-15T09:15:22.384Z"
+      "url": "https://www.twitch.tv/videos/2958469823?t=23h29m21s",
+      "createdAt": "2026-12-15T09:15:22.384Z",
+      "unplayed": true
     }
   ],
   "team": {
