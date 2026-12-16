@@ -170,12 +170,12 @@
     },
     {
       "key": "2026-12-16-2",
-      "start": "2026-12-16T07:00:00Z",
+      "start": "2026-12-16T07:30:00Z",
       "event": "eXTREMESLAND Stage 1 2026",
       "pid": 1876541,
       "ch": "extremeslandasia",
       "prevPid": 1876540,
-      "prevUntil": "2026-12-16T08:00:00.000Z"
+      "prevUntil": "2026-12-16T08:13:19.000Z"
     }
   ],
   "links": [
