@@ -267,7 +267,7 @@
       "start": "2026-12-16T19:25:00Z",
       "event": "DraculaN Season 8 2026",
       "pid": 1865406,
-      "ch": ""
+      "ch": "nightkkid"
     }
   ],
   "links": [
@@ -1180,6 +1180,37 @@
       "url": "https://www.twitch.tv/videos/2960267635?t=2h34m19s",
       "createdAt": "2026-12-16T12:14:28.100Z",
       "unplayed": true
+    },
+    {
+      "id": "2026-12-16-2-definitif",
+      "match": "2026-12-16-2",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2957626922?t=77h32m17s",
+      "createdAt": "2026-12-16T19:30:58.975Z"
+    },
+    {
+      "id": "2026-12-16-2-map1",
+      "match": "2026-12-16-2",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2957626922?t=77h32m49s",
+      "createdAt": "2026-12-16T19:30:58.975Z"
+    },
+    {
+      "id": "2026-12-16-2-map2",
+      "match": "2026-12-16-2",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2957626922?t=77h32m17s",
+      "createdAt": "2026-12-16T19:30:58.975Z"
+    },
+    {
+      "id": "2026-12-16-2-map3",
+      "match": "2026-12-16-2",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2957626922?t=77h32m17s",
+      "createdAt": "2026-12-16T19:30:58.975Z"
     }
   ],
   "team": {
