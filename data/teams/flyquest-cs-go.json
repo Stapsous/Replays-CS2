@@ -175,7 +175,8 @@
       "pid": 1876541,
       "ch": "extremeslandasia",
       "prevPid": 1876540,
-      "prevUntil": "2026-12-16T08:13:19.000Z"
+      "prevUntil": "2026-12-16T08:13:19.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -700,7 +701,8 @@
       "match": "2026-12-16-2",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2960072324?t=4h04m36s",
-      "createdAt": "2026-12-16T07:39:10.359Z"
+      "createdAt": "2026-12-16T07:39:10.359Z",
+      "end": "4h45m04s"
     },
     {
       "id": "2026-12-16-2-map1",
