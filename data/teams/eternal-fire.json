@@ -209,7 +209,7 @@
       "start": "2026-12-16T15:30:00Z",
       "event": "DraculaN Season 8 2026",
       "pid": 1865386,
-      "ch": ""
+      "ch": "sweektw"
     }
   ],
   "links": [
@@ -858,6 +858,37 @@
       "url": "https://www.twitch.tv/videos/2954551941?t=3h20m17s",
       "createdAt": "2026-12-10T09:06:52.810Z",
       "unplayed": true
+    },
+    {
+      "id": "2026-12-16-definitif",
+      "match": "2026-12-16",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2959490254?t=24h20m20s",
+      "createdAt": "2026-12-16T17:12:25.052Z"
+    },
+    {
+      "id": "2026-12-16-map1",
+      "match": "2026-12-16",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2959490254?t=24h20m52s",
+      "createdAt": "2026-12-16T17:12:25.052Z"
+    },
+    {
+      "id": "2026-12-16-map2",
+      "match": "2026-12-16",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2959490254?t=25h31m41s",
+      "createdAt": "2026-12-16T17:12:25.052Z"
+    },
+    {
+      "id": "2026-12-16-map3",
+      "match": "2026-12-16",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2959490254?t=24h20m20s",
+      "createdAt": "2026-12-16T17:12:25.052Z"
     }
   ],
   "team": {
