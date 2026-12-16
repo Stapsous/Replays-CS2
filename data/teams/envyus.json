@@ -133,7 +133,7 @@
       "start": "2026-12-16T15:30:00Z",
       "event": "DraculaN Season 8 2026",
       "pid": 1865349,
-      "ch": ""
+      "ch": "krl_stream"
     },
     {
       "key": "2026-12-12",
@@ -658,6 +658,37 @@
       "map": 3,
       "url": "https://www.twitch.tv/videos/2956455689?t=35h28m18s",
       "createdAt": "2026-12-13T17:59:12.420Z"
+    },
+    {
+      "id": "2026-12-16-definitif",
+      "match": "2026-12-16",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2960267635?t=4h05m48s",
+      "createdAt": "2026-12-16T17:01:53.401Z"
+    },
+    {
+      "id": "2026-12-16-map1",
+      "match": "2026-12-16",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2960267635?t=4h06m19s",
+      "createdAt": "2026-12-16T17:01:53.401Z"
+    },
+    {
+      "id": "2026-12-16-map2",
+      "match": "2026-12-16",
+      "kind": "map",
+      "map": 2,
+      "url": "https://www.twitch.tv/videos/2960267635?t=4h59m48s",
+      "createdAt": "2026-12-16T17:01:53.401Z"
+    },
+    {
+      "id": "2026-12-16-map3",
+      "match": "2026-12-16",
+      "kind": "map",
+      "map": 3,
+      "url": "https://www.twitch.tv/videos/2960267635?t=4h05m48s",
+      "createdAt": "2026-12-16T17:01:53.401Z"
     }
   ],
   "team": {
