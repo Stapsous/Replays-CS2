@@ -163,7 +163,9 @@
       "start": "2026-12-17T11:00:00Z",
       "event": "Roman Imperium Cup Season 10 2026",
       "pid": 1865615,
-      "ch": "roman"
+      "ch": "roman",
+      "prevPid": 1865594,
+      "prevUntil": "2026-12-17T01:17:06.000Z"
     }
   ],
   "links": [
