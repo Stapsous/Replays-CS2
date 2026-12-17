@@ -225,7 +225,8 @@
       "start": "2026-12-17T16:40:00Z",
       "event": "DraculaN Season 8 2026",
       "pid": 1865420,
-      "ch": "dayneez"
+      "ch": "dayneez",
+      "done": true
     }
   ],
   "links": [
@@ -959,7 +960,8 @@
       "match": "2026-12-17-2",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2960403926?t=25h09m29s",
-      "createdAt": "2026-12-17T16:46:25.934Z"
+      "createdAt": "2026-12-17T16:46:25.934Z",
+      "end": "26h59m49s"
     },
     {
       "id": "2026-12-17-2-map1",
@@ -982,8 +984,9 @@
       "match": "2026-12-17-2",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2960403926?t=25h09m29s",
-      "createdAt": "2026-12-17T16:46:25.934Z"
+      "url": "https://www.twitch.tv/videos/2960403926?t=27h00m19s",
+      "createdAt": "2026-12-17T16:46:25.934Z",
+      "unplayed": true
     }
   ],
   "team": {
