@@ -227,6 +227,15 @@
       "pid": 1865420,
       "ch": "dayneez",
       "done": true
+    },
+    {
+      "key": "2026-12-18",
+      "start": "2026-12-18T15:30:00Z",
+      "event": "DraculaN Season 8 2026",
+      "pid": 1865417,
+      "ch": "",
+      "decoy": true,
+      "after": "2026-12-17-2"
     }
   ],
   "links": [

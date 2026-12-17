@@ -179,7 +179,8 @@
       "pid": 1865413,
       "ch": "dayneez",
       "prevPid": 1865420,
-      "prevUntil": "2026-12-17T21:42:09.000Z"
+      "prevUntil": "2026-12-17T21:42:09.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -754,7 +755,8 @@
       "match": "2026-12-17-2",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2960403926?t=27h42m04s",
-      "createdAt": "2026-12-17T19:16:03.452Z"
+      "createdAt": "2026-12-17T19:16:03.452Z",
+      "end": "30h32m03s"
     },
     {
       "id": "2026-12-17-2-map1",
@@ -777,7 +779,7 @@
       "match": "2026-12-17-2",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2960403926?t=27h42m04s",
+      "url": "https://www.twitch.tv/videos/2960403926?t=29h46m01s",
       "createdAt": "2026-12-17T19:16:03.452Z"
     }
   ],
