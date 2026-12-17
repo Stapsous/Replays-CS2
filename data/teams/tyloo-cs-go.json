@@ -154,7 +154,7 @@
       "start": "2026-12-17T10:00:00Z",
       "event": "ESL Challenger League Asia-Pacific Finals season 52 2026",
       "pid": 1872496,
-      "ch": ""
+      "ch": "eslcsb"
     }
   ],
   "links": [
@@ -654,6 +654,13 @@
       "url": "https://www.twitch.tv/videos/2954690636?t=2h33m37s",
       "createdAt": "2026-12-10T14:08:44.748Z",
       "unplayed": true
+    },
+    {
+      "id": "2026-12-17-prevu",
+      "match": "2026-12-17",
+      "kind": "prevu",
+      "url": "https://www.twitch.tv/videos/2961114301?t=0h16m28s",
+      "createdAt": "2026-12-17T10:01:35.970Z"
     }
   ],
   "team": {
