@@ -186,7 +186,8 @@
       "pid": 1872496,
       "ch": "eslcsb",
       "decoy": true,
-      "after": "2026-12-16"
+      "after": "2026-12-16",
+      "done": true
     }
   ],
   "links": [
@@ -760,7 +761,8 @@
       "match": "2026-12-17",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2961114301?t=0h31m24s",
-      "createdAt": "2026-12-17T10:17:15.274Z"
+      "createdAt": "2026-12-17T10:17:15.274Z",
+      "end": "2h33m53s"
     },
     {
       "id": "2026-12-17-map1",
@@ -783,8 +785,9 @@
       "match": "2026-12-17",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2961114301?t=0h31m24s",
-      "createdAt": "2026-12-17T10:17:15.274Z"
+      "url": "https://www.twitch.tv/videos/2961114301?t=2h34m23s",
+      "createdAt": "2026-12-17T10:17:15.274Z",
+      "unplayed": true
     }
   ],
   "team": {
