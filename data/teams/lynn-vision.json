@@ -188,6 +188,22 @@
       "decoy": true,
       "after": "2026-12-16",
       "done": true
+    },
+    {
+      "key": "2026-12-19",
+      "start": "2026-12-19T04:00:00Z",
+      "event": "eXTREMESLAND Stage 2 2026",
+      "pid": 1876558,
+      "ch": "extremeslandasia"
+    },
+    {
+      "key": "2026-12-18",
+      "start": "2026-12-18T10:00:00Z",
+      "event": "ESL Challenger League Asia-Pacific Finals season 52 2026",
+      "pid": 1872497,
+      "ch": "",
+      "decoy": true,
+      "after": "2026-12-17"
     }
   ],
   "links": [
