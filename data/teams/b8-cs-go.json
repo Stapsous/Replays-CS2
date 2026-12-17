@@ -159,7 +159,9 @@
       "start": "2026-12-17T19:00:00Z",
       "event": "DraculaN Season 8 2026",
       "pid": 1865413,
-      "ch": ""
+      "ch": "dayneez",
+      "prevPid": 1865420,
+      "prevUntil": "2026-12-17T21:42:09.000Z"
     }
   ],
   "links": [
