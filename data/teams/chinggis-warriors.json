@@ -187,7 +187,8 @@
       "pid": 1876557,
       "ch": "extremeslandasia",
       "prevPid": 1876556,
-      "prevUntil": "2026-12-18T13:20:56.000Z"
+      "prevUntil": "2026-12-18T13:20:56.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -743,7 +744,8 @@
       "match": "2026-12-18-3",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2961829272?t=6h53m57s",
-      "createdAt": "2026-12-18T10:26:43.406Z"
+      "createdAt": "2026-12-18T10:26:43.406Z",
+      "end": "8h23m02s"
     },
     {
       "id": "2026-12-18-3-map1",
@@ -766,8 +768,9 @@
       "match": "2026-12-18-3",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2961829272?t=6h53m57s",
-      "createdAt": "2026-12-18T10:26:43.406Z"
+      "url": "https://www.twitch.tv/videos/2961829272?t=8h23m32s",
+      "createdAt": "2026-12-18T10:26:43.406Z",
+      "unplayed": true
     }
   ],
   "team": {
