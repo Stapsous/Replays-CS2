@@ -193,7 +193,17 @@
       "start": "2026-12-18T04:00:00Z",
       "event": "eXTREMESLAND Stage 2 2026",
       "pid": 1876553,
-      "ch": "extremeslandasia"
+      "ch": "extremeslandasia",
+      "done": true
+    },
+    {
+      "key": "2026-12-18-2",
+      "start": "2026-12-18T06:00:00Z",
+      "event": "eXTREMESLAND Stage 2 2026",
+      "pid": 1876555,
+      "ch": "extremeslandasia",
+      "prevPid": 1876554,
+      "prevUntil": "2026-12-18T07:00:00.000Z"
     }
   ],
   "links": [
@@ -757,7 +767,8 @@
       "match": "2026-12-18",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2961829272?t=0h32m39s",
-      "createdAt": "2026-12-18T04:05:18.980Z"
+      "createdAt": "2026-12-18T04:05:18.980Z",
+      "end": "1h04m49s"
     },
     {
       "id": "2026-12-18-map1",
