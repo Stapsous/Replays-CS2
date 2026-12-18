@@ -171,7 +171,8 @@
       "start": "2026-12-17T22:00:00Z",
       "event": "ESL Challenger League South America Finals season 52 2026",
       "pid": 1871166,
-      "ch": "eslcs"
+      "ch": "eslcs",
+      "done": true
     }
   ],
   "links": [
@@ -706,7 +707,8 @@
       "match": "2026-12-17",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2961562898?t=0h33m49s",
-      "createdAt": "2026-12-17T22:11:13.524Z"
+      "createdAt": "2026-12-17T22:11:13.524Z",
+      "end": "2h31m06s"
     },
     {
       "id": "2026-12-17-map1",
@@ -729,8 +731,9 @@
       "match": "2026-12-17",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2961562898?t=0h33m49s",
-      "createdAt": "2026-12-17T22:11:13.524Z"
+      "url": "https://www.twitch.tv/videos/2961562898?t=2h31m36s",
+      "createdAt": "2026-12-17T22:11:13.524Z",
+      "unplayed": true
     }
   ],
   "team": {
