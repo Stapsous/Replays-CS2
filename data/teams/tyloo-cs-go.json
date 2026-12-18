@@ -164,7 +164,8 @@
       "pid": 1876554,
       "ch": "extremeslandasia",
       "prevPid": 1876553,
-      "prevUntil": "2026-12-18T06:03:40.000Z"
+      "prevUntil": "2026-12-18T06:03:40.000Z",
+      "done": true
     },
     {
       "key": "2026-12-18-2",
@@ -172,6 +173,15 @@
       "event": "ESL Challenger League Asia-Pacific Finals season 52 2026",
       "pid": 1872497,
       "ch": ""
+    },
+    {
+      "key": "2026-12-18-3",
+      "start": "2026-12-18T07:00:00Z",
+      "event": "eXTREMESLAND Stage 2 2026",
+      "pid": 1876555,
+      "ch": "extremeslandasia",
+      "prevPid": 1876554,
+      "prevUntil": "2026-12-18T07:31:36.000Z"
     }
   ],
   "links": [
@@ -724,7 +734,8 @@
       "match": "2026-12-18",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2961829272?t=2h00m35s",
-      "createdAt": "2026-12-18T05:32:41.111Z"
+      "createdAt": "2026-12-18T05:32:41.111Z",
+      "end": "2h50m25s"
     },
     {
       "id": "2026-12-18-map1",
