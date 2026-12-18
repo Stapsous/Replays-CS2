@@ -284,7 +284,8 @@
       "pid": 1865417,
       "ch": "streamcast_cs_2",
       "prevPid": 1865423,
-      "prevUntil": "2026-12-18T17:02:21.000Z"
+      "prevUntil": "2026-12-18T17:02:21.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -1236,7 +1237,8 @@
       "match": "2026-12-18",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2962130551?t=0h45m10s",
-      "createdAt": "2026-12-18T15:32:21.336Z"
+      "createdAt": "2026-12-18T15:32:21.336Z",
+      "end": "2h49m35s"
     },
     {
       "id": "2026-12-18-map1",
@@ -1259,8 +1261,9 @@
       "match": "2026-12-18",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2962130551?t=0h45m10s",
-      "createdAt": "2026-12-18T15:32:21.336Z"
+      "url": "https://www.twitch.tv/videos/2962130551?t=2h50m05s",
+      "createdAt": "2026-12-18T15:32:21.336Z",
+      "unplayed": true
     }
   ],
   "team": {
