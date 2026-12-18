@@ -171,6 +171,13 @@
       "pid": 1865416,
       "ch": "streamcast_cs",
       "done": true
+    },
+    {
+      "key": "2026-12-19",
+      "start": "2026-12-19T12:00:00Z",
+      "event": "DraculaN Season 8 2026",
+      "pid": 1865430,
+      "ch": ""
     }
   ],
   "links": [
