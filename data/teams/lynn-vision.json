@@ -203,7 +203,8 @@
       "pid": 1872497,
       "ch": "eslcsb",
       "decoy": true,
-      "after": "2026-12-17"
+      "after": "2026-12-17",
+      "done": true
     }
   ],
   "links": [
@@ -817,7 +818,8 @@
       "match": "2026-12-18",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2961978621?t=0h59m06s",
-      "createdAt": "2026-12-18T10:26:43.406Z"
+      "createdAt": "2026-12-18T10:26:43.406Z",
+      "end": "6h38m03s"
     },
     {
       "id": "2026-12-18-map1",
@@ -848,7 +850,7 @@
       "match": "2026-12-18",
       "kind": "map",
       "map": 4,
-      "url": "https://www.twitch.tv/videos/2961978621?t=0h59m06s",
+      "url": "https://www.twitch.tv/videos/2961978621?t=4h47m46s",
       "createdAt": "2026-12-18T10:26:43.406Z"
     },
     {
@@ -856,7 +858,7 @@
       "match": "2026-12-18",
       "kind": "map",
       "map": 5,
-      "url": "https://www.twitch.tv/videos/2961978621?t=0h59m06s",
+      "url": "https://www.twitch.tv/videos/2961978621?t=5h47m19s",
       "createdAt": "2026-12-18T10:26:43.406Z"
     }
   ],
