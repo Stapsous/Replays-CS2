@@ -744,6 +744,21 @@
       "map": 1,
       "url": "https://www.twitch.tv/videos/2961829272?t=2h01m06s",
       "createdAt": "2026-12-18T05:32:41.111Z"
+    },
+    {
+      "id": "2026-12-18-3-definitif",
+      "match": "2026-12-18-3",
+      "kind": "definitif",
+      "url": "https://www.twitch.tv/videos/2961829272?t=3h28m09s",
+      "createdAt": "2026-12-18T07:00:04.606Z"
+    },
+    {
+      "id": "2026-12-18-3-map1",
+      "match": "2026-12-18-3",
+      "kind": "map",
+      "map": 1,
+      "url": "https://www.twitch.tv/videos/2961829272?t=3h28m39s",
+      "createdAt": "2026-12-18T07:00:04.606Z"
     }
   ],
   "team": {
