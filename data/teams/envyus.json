@@ -197,7 +197,8 @@
       "pid": 1865427,
       "ch": "krl_stream",
       "prevPid": 1865424,
-      "prevUntil": "2026-12-18T17:04:23.000Z"
+      "prevUntil": "2026-12-18T17:04:23.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -837,7 +838,8 @@
       "match": "2026-12-18-2",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2962298863?t=0h46m55s",
-      "createdAt": "2026-12-18T19:18:43.997Z"
+      "createdAt": "2026-12-18T19:18:43.997Z",
+      "end": "2h25m15s"
     },
     {
       "id": "2026-12-18-2-map1",
@@ -860,8 +862,9 @@
       "match": "2026-12-18-2",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2962298863?t=0h46m55s",
-      "createdAt": "2026-12-18T19:18:43.997Z"
+      "url": "https://www.twitch.tv/videos/2962298863?t=2h25m45s",
+      "createdAt": "2026-12-18T19:18:43.997Z",
+      "unplayed": true
     }
   ],
   "team": {
