@@ -205,6 +205,15 @@
       "prevPid": 1876554,
       "prevUntil": "2026-12-18T07:31:36.000Z",
       "done": true
+    },
+    {
+      "key": "2026-12-18-3",
+      "start": "2026-12-18T11:00:00Z",
+      "event": "eXTREMESLAND Stage 2 2026",
+      "pid": 1876557,
+      "ch": "extremeslandasia",
+      "prevPid": 1876556,
+      "prevUntil": "2026-12-18T13:20:56.000Z"
     }
   ],
   "links": [
