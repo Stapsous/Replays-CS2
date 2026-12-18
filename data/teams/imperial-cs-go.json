@@ -173,6 +173,15 @@
       "pid": 1871166,
       "ch": "eslcs",
       "done": true
+    },
+    {
+      "key": "2026-12-18",
+      "start": "2026-12-18T22:00:00Z",
+      "event": "ESL Challenger League South America Finals season 52 2026",
+      "pid": 1871167,
+      "ch": "kabrafps",
+      "decoy": true,
+      "after": "2026-12-17"
     }
   ],
   "links": [
