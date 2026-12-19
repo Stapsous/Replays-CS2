@@ -272,6 +272,15 @@
       "pid": 1871769,
       "ch": "puntogamers_",
       "done": true
+    },
+    {
+      "key": "2026-12-19-2",
+      "start": "2026-12-19T22:00:00Z",
+      "event": "Punto Gamers Cup Season 2 2026",
+      "pid": 1871771,
+      "ch": "puntogamers_",
+      "prevPid": 1871770,
+      "prevUntil": "2026-12-20T00:03:02.000Z"
     }
   ],
   "links": [
