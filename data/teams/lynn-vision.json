@@ -206,6 +206,15 @@
       "decoy": true,
       "after": "2026-12-17",
       "done": true
+    },
+    {
+      "key": "2026-12-19-2",
+      "start": "2026-12-19T07:30:00Z",
+      "event": "eXTREMESLAND Stage 2 2026",
+      "pid": 1876561,
+      "ch": "extremeslandasia",
+      "prevPid": 1876560,
+      "prevUntil": "2026-12-19T08:30:00.000Z"
     }
   ],
   "links": [
