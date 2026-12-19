@@ -247,7 +247,8 @@
       "pid": 1865418,
       "ch": "dayneez",
       "decoy": true,
-      "after": "2026-12-18"
+      "after": "2026-12-18",
+      "done": true
     }
   ],
   "links": [
@@ -1047,7 +1048,8 @@
       "match": "2026-12-19",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2962360468?t=19h58m27s",
-      "createdAt": "2026-12-19T15:42:05.164Z"
+      "createdAt": "2026-12-19T15:42:05.164Z",
+      "end": "21h27m15s"
     },
     {
       "id": "2026-12-19-map1",
@@ -1070,8 +1072,9 @@
       "match": "2026-12-19",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2962360468?t=19h58m27s",
-      "createdAt": "2026-12-19T15:42:05.164Z"
+      "url": "https://www.twitch.tv/videos/2962360468?t=21h27m45s",
+      "createdAt": "2026-12-19T15:42:05.164Z",
+      "unplayed": true
     }
   ],
   "team": {
