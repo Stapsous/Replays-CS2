@@ -280,7 +280,8 @@
       "pid": 1871771,
       "ch": "puntogamers_",
       "prevPid": 1871770,
-      "prevUntil": "2026-12-20T00:03:02.000Z"
+      "prevUntil": "2026-12-20T00:03:02.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -1210,7 +1211,8 @@
       "match": "2026-12-19-2",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2963115021?t=6h36m39s",
-      "createdAt": "2026-12-19T22:12:05.704Z"
+      "createdAt": "2026-12-19T22:12:05.704Z",
+      "end": "8h14m05s"
     },
     {
       "id": "2026-12-19-2-map1",
@@ -1233,8 +1235,9 @@
       "match": "2026-12-19-2",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2963115021?t=6h36m39s",
-      "createdAt": "2026-12-19T22:12:05.704Z"
+      "url": "https://www.twitch.tv/videos/2963115021?t=8h14m35s",
+      "createdAt": "2026-12-19T22:12:05.704Z",
+      "unplayed": true
     }
   ],
   "team": {
