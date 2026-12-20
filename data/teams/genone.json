@@ -384,7 +384,8 @@
       "pid": 1856464,
       "ch": "masked",
       "decoy": true,
-      "after": "2026-12-19"
+      "after": "2026-12-19",
+      "done": true
     }
   ],
   "links": [
@@ -1046,7 +1047,8 @@
       "match": "2026-12-20",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2963831162?t=1h21m35s",
-      "createdAt": "2026-12-20T09:36:32.967Z"
+      "createdAt": "2026-12-20T09:36:32.967Z",
+      "end": "2h52m45s"
     },
     {
       "id": "2026-12-20-map1",
@@ -1069,8 +1071,9 @@
       "match": "2026-12-20",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2963831162?t=1h21m35s",
-      "createdAt": "2026-12-20T09:36:32.967Z"
+      "url": "https://www.twitch.tv/videos/2963831162?t=2h53m15s",
+      "createdAt": "2026-12-20T09:36:32.967Z",
+      "unplayed": true
     }
   ],
   "team": {
