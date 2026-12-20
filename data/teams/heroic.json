@@ -301,7 +301,8 @@
       "start": "2026-12-20T18:00:00Z",
       "event": "DraculaN Season 8 2026",
       "pid": 1865433,
-      "ch": "lentbb"
+      "ch": "lentbb",
+      "done": true
     }
   ],
   "links": [
@@ -1319,7 +1320,8 @@
       "match": "2026-12-20",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2962976169?t=30h09m15s",
-      "createdAt": "2026-12-20T18:19:57.965Z"
+      "createdAt": "2026-12-20T18:19:57.965Z",
+      "end": "31h41m51s"
     },
     {
       "id": "2026-12-20-map1",
@@ -1342,8 +1344,9 @@
       "match": "2026-12-20",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2962976169?t=30h09m15s",
-      "createdAt": "2026-12-20T18:19:57.965Z"
+      "url": "https://www.twitch.tv/videos/2962976169?t=31h42m21s",
+      "createdAt": "2026-12-20T18:19:57.965Z",
+      "unplayed": true
     }
   ],
   "team": {

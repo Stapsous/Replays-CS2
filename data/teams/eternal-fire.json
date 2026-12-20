@@ -257,7 +257,8 @@
       "pid": 1865433,
       "ch": "lentbb",
       "decoy": true,
-      "after": "2026-12-19"
+      "after": "2026-12-19",
+      "done": true
     }
   ],
   "links": [
@@ -1090,7 +1091,8 @@
       "match": "2026-12-20",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2962976169?t=30h09m15s",
-      "createdAt": "2026-12-20T18:19:57.965Z"
+      "createdAt": "2026-12-20T18:19:57.965Z",
+      "end": "31h41m51s"
     },
     {
       "id": "2026-12-20-map1",
@@ -1113,8 +1115,9 @@
       "match": "2026-12-20",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2962976169?t=30h09m15s",
-      "createdAt": "2026-12-20T18:19:57.965Z"
+      "url": "https://www.twitch.tv/videos/2962976169?t=31h42m21s",
+      "createdAt": "2026-12-20T18:19:57.965Z",
+      "unplayed": true
     }
   ],
   "team": {
