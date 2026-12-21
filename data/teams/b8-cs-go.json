@@ -185,7 +185,8 @@
       "start": "2026-12-19T19:00:00Z",
       "event": "DraculaN Season 8 2026",
       "pid": 1865431,
-      "ch": ""
+      "ch": "",
+      "done": true
     },
     {
       "key": "2026-12-20",
