@@ -407,7 +407,8 @@
       "pid": 1856469,
       "ch": "icemo21",
       "decoy": true,
-      "after": "2026-12-21"
+      "after": "2026-12-21",
+      "done": true
     }
   ],
   "links": [
@@ -1148,7 +1149,8 @@
       "match": "2026-12-22",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2962900887?t=71h55m26s",
-      "createdAt": "2026-12-22T09:07:32.228Z"
+      "createdAt": "2026-12-22T09:07:32.228Z",
+      "end": "74h16m09s"
     },
     {
       "id": "2026-12-22-map1",
@@ -1171,8 +1173,9 @@
       "match": "2026-12-22",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2962900887?t=71h55m26s",
-      "createdAt": "2026-12-22T09:07:32.228Z"
+      "url": "https://www.twitch.tv/videos/2962900887?t=74h16m39s",
+      "createdAt": "2026-12-22T09:07:32.228Z",
+      "unplayed": true
     }
   ],
   "team": {
