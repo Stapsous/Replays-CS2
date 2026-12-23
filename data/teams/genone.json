@@ -417,7 +417,8 @@
       "pid": 1856471,
       "ch": "nagu_fr",
       "decoy": true,
-      "after": "2026-12-22"
+      "after": "2026-12-22",
+      "done": true
     }
   ],
   "links": [
@@ -1191,7 +1192,8 @@
       "match": "2026-12-23",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2964834579?t=45h39m27s",
-      "createdAt": "2026-12-23T09:22:32.234Z"
+      "createdAt": "2026-12-23T09:22:32.234Z",
+      "end": "49h07m17s"
     },
     {
       "id": "2026-12-23-map1",
@@ -1222,16 +1224,18 @@
       "match": "2026-12-23",
       "kind": "map",
       "map": 4,
-      "url": "https://www.twitch.tv/videos/2964834579?t=45h39m27s",
-      "createdAt": "2026-12-23T09:22:32.234Z"
+      "url": "https://www.twitch.tv/videos/2964834579?t=49h07m47s",
+      "createdAt": "2026-12-23T09:22:32.234Z",
+      "unplayed": true
     },
     {
       "id": "2026-12-23-map5",
       "match": "2026-12-23",
       "kind": "map",
       "map": 5,
-      "url": "https://www.twitch.tv/videos/2964834579?t=45h39m27s",
-      "createdAt": "2026-12-23T09:22:32.234Z"
+      "url": "https://www.twitch.tv/videos/2964834579?t=49h07m47s",
+      "createdAt": "2026-12-23T09:22:32.234Z",
+      "unplayed": true
     }
   ],
   "team": {
