@@ -169,7 +169,8 @@
       "start": "2026-12-25T03:00:00Z",
       "event": "VOID Masters 2026",
       "pid": 1865905,
-      "ch": "vanfantv"
+      "ch": "vanfantv",
+      "done": true
     },
     {
       "key": "2026-12-16",
@@ -1038,7 +1039,8 @@
       "match": "2026-12-25",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2931323066?t=903h19m19s",
-      "createdAt": "2026-12-25T03:06:01.001Z"
+      "createdAt": "2026-12-25T03:06:01.001Z",
+      "end": "904h50m07s"
     },
     {
       "id": "2026-12-25-map1",
@@ -1061,8 +1063,9 @@
       "match": "2026-12-25",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2931323066?t=903h19m19s",
-      "createdAt": "2026-12-25T03:06:01.001Z"
+      "url": "https://www.twitch.tv/videos/2931323066?t=904h50m37s",
+      "createdAt": "2026-12-25T03:06:01.001Z",
+      "unplayed": true
     }
   ],
   "team": {
