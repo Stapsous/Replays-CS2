@@ -245,6 +245,15 @@
       "pid": 1865907,
       "ch": "vanfantv",
       "done": true
+    },
+    {
+      "key": "2026-12-27",
+      "start": "2026-12-27T03:00:00Z",
+      "event": "VOID Masters 2026",
+      "pid": 1865909,
+      "ch": "",
+      "decoy": true,
+      "after": "2026-12-26"
     }
   ],
   "links": [
