@@ -253,7 +253,8 @@
       "pid": 1865909,
       "ch": "trottah",
       "decoy": true,
-      "after": "2026-12-26"
+      "after": "2026-12-26",
+      "done": true
     }
   ],
   "links": [
@@ -1136,7 +1137,8 @@
       "match": "2026-12-27",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2969799386?t=2h48m00s",
-      "createdAt": "2026-12-27T03:27:14.642Z"
+      "createdAt": "2026-12-27T03:27:14.642Z",
+      "end": "4h38m21s"
     },
     {
       "id": "2026-12-27-map1",
@@ -1159,8 +1161,9 @@
       "match": "2026-12-27",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2969799386?t=2h48m00s",
-      "createdAt": "2026-12-27T03:27:14.642Z"
+      "url": "https://www.twitch.tv/videos/2969799386?t=4h38m51s",
+      "createdAt": "2026-12-27T03:27:14.642Z",
+      "unplayed": true
     }
   ],
   "team": {
