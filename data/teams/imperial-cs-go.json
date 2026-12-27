@@ -183,6 +183,13 @@
       "decoy": true,
       "after": "2026-12-17",
       "done": true
+    },
+    {
+      "key": "2027-01-02",
+      "start": "2027-01-02T21:00:00Z",
+      "event": "RES Showdown South America season 5 2027",
+      "pid": 1900152,
+      "ch": ""
     }
   ],
   "links": [
