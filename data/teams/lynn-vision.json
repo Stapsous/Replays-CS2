@@ -263,7 +263,8 @@
       "pid": 1865898,
       "ch": "trottah",
       "prevPid": 1865899,
-      "prevUntil": "2026-12-28T08:04:53.000Z"
+      "prevUntil": "2026-12-28T08:04:53.000Z",
+      "done": true
     }
   ],
   "links": [
@@ -1186,7 +1187,8 @@
       "match": "2026-12-28",
       "kind": "definitif",
       "url": "https://www.twitch.tv/videos/2970777615?t=4h29m46s",
-      "createdAt": "2026-12-28T05:31:21.600Z"
+      "createdAt": "2026-12-28T05:31:21.600Z",
+      "end": "6h11m33s"
     },
     {
       "id": "2026-12-28-map1",
@@ -1209,8 +1211,9 @@
       "match": "2026-12-28",
       "kind": "map",
       "map": 3,
-      "url": "https://www.twitch.tv/videos/2970777615?t=4h29m46s",
-      "createdAt": "2026-12-28T05:31:21.600Z"
+      "url": "https://www.twitch.tv/videos/2970777615?t=6h12m03s",
+      "createdAt": "2026-12-28T05:31:21.600Z",
+      "unplayed": true
     }
   ],
   "team": {
