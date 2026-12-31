@@ -289,7 +289,8 @@
       "pid": 1865903,
       "ch": "lamm1k",
       "prevPid": 1865902,
-      "prevUntil": "2026-12-30T08:07:19.000Z"
+      "prevUntil": "2026-12-30T08:07:19.000Z",
+      "done": true
     }
   ],
   "links": [
