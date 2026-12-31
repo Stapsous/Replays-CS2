@@ -279,7 +279,8 @@
       "start": "2026-12-30T03:00:00Z",
       "event": "VOID Masters 2026",
       "pid": 1865902,
-      "ch": "lamm1k"
+      "ch": "lamm1k",
+      "done": true
     },
     {
       "key": "2026-12-30-2",
