@@ -159,6 +159,13 @@
       "decoy": true,
       "after": "2026-12-06",
       "done": true
+    },
+    {
+      "key": "2027-01-03",
+      "start": "2027-01-02T23:00:00Z",
+      "event": "BLAST Bounty North American Qualifier season 1 2027",
+      "pid": 1900178,
+      "ch": ""
     }
   ],
   "links": [
