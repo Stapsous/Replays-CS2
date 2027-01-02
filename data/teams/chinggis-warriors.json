@@ -218,6 +218,15 @@
       "event": "Asian Champions League Challenger season 1 2027",
       "pid": 1900161,
       "ch": "acl"
+    },
+    {
+      "key": "2027-01-03",
+      "start": "2027-01-03T07:00:00Z",
+      "event": "Asian Champions League Challenger season 1 2027",
+      "pid": 1900165,
+      "ch": "acl",
+      "decoy": true,
+      "after": "2027-01-02"
     }
   ],
   "links": [
